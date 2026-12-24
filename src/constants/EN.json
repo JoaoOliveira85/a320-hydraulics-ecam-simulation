@@ -1,4 +1,15 @@
 {
+  "shell": {
+    "title": "A320 hydraulics",
+    "views": { "label": "Views", "ecam": "ECAM", "cockpit": "Cockpit" },
+    "theme_label": "Theme",
+    "themes": {
+      "auto": "Auto",
+      "light": "Light",
+      "dark": "Dark",
+      "contrast": "High contrast"
+    }
+  },
   "ecam": {
     "title": "ECAM"
   },

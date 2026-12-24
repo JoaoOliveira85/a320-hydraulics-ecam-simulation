@@ -6,7 +6,6 @@ import {
   AccordionDetails,
   Typography,
   Box,
-  useMediaQuery,
   Tabs,
   Tab,
 } from "@mui/material";
@@ -14,7 +13,7 @@ import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import { useContext, useMemo, useState } from "react";
 import { OverheadPanel } from "./subComponents/OverheadPanel/OverheadPanel";
 import EN from "constants/EN.json";
-import { useHydraulicContext } from "hooks";
+import { useHydraulicContext, useMediaQuery } from "hooks";
 import { SimulationSettingsComponent } from "./subComponents/SimulationSettingsComponent/SimulationSettingsComponent";
 import {
   Colors,

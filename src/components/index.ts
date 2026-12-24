@@ -1,3 +1,4 @@
+export * from "./Shell";
 export * from "./App";
 export * from "./LayoutConstructor";
 export * from "./Ecam";

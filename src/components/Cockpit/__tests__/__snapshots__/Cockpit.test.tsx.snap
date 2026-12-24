@@ -3,10 +3,10 @@
 exports[`CockpitComponent Component > GIVEN the component is rendered > THEN it gets rendered as expected 1`] = `
 <DocumentFragment>
   <div
-    class="MuiContainer-root MuiContainer-disableGutters css-u0unu1-MuiContainer-root"
+    class="cockpit"
   >
     <div
-      class="MuiBox-root css-yyarl5"
+      class="cockpit__overhead"
     >
       <div
         class="overhead-container"
@@ -79,7 +79,7 @@ exports[`CockpitComponent Component > GIVEN the component is rendered > THEN it 
       </div>
     </div>
     <div
-      class="MuiBox-root css-8b2n9g"
+      class="cockpit__front"
     >
       <div
         class="cockpit-container"

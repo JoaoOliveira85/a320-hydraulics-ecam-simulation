@@ -3,7 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
     <title>A320 Hydraulics ECAM</title>
+    <!-- Sets the theme before the first paint. Repeats src/hooks/useTheme; a test compares the two. -->
+    <script id="first-theme">
+      (function () {
+        var kept = null;
+        try {
+          kept = localStorage.getItem("a320:theme");
+        } catch (e) {}
+        var dark = matchMedia("(prefers-color-scheme: dark)").matches;
+        var known = kept === "light" || kept === "dark" || kept === "contrast";
+        document.documentElement.dataset.theme = known
+          ? kept
+          : dark
+            ? "dark"
+            : "light";
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

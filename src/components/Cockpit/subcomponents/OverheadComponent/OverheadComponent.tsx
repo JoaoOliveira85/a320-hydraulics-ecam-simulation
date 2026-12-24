@@ -13,8 +13,7 @@ import blueElectricPumpDay from "assets/buttons/blue_pump_day_on.webp";
 import blueElectricPumpNight from "assets/buttons/blue_pump_night_on.webp";
 import yellowElectricPumpDay from "assets/buttons/elec_pump_day_on.webp";
 import yellowElectricPumpNight from "assets/buttons/elec_pump_night_on.webp";
-import { useMediaQuery } from "@mui/material";
-import { useHydraulicContext } from "hooks";
+import { useHydraulicContext, useTheme } from "hooks";
 import { Ptus, Pumps } from "types";
 
 import EN from "constants/EN.json";
@@ -44,9 +43,7 @@ const images: ImageCollection = {
 };
 
 export const OverheadComponent = () => {
-  const currentTheme = useMediaQuery("(prefers-color-scheme: dark)")
-    ? "night"
-    : "day";
+  const currentTheme = useTheme().theme === "light" ? "day" : "night";
 
   const context = useContext(HydraulicContext);
 

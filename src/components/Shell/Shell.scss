@@ -1,0 +1,89 @@
+.shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+  height: 100vh;
+}
+
+.tk-appbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-5);
+  padding: var(--space-2) var(--space-4);
+  background: var(--header);
+  border-bottom: 1px solid var(--divider);
+  box-shadow: inset 0 1px 0 var(--highlight);
+
+  &__end {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-inline-start: auto;
+  }
+
+  &__label {
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+  }
+}
+
+.tk-brand {
+  font: 700 var(--fs-sm) / 1.35 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tk-nav {
+  display: flex;
+  gap: var(--space-1);
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--control-h);
+    padding: 0 var(--space-4);
+    border: 1px solid transparent;
+    color: var(--text);
+    text-decoration: none;
+
+    &:hover {
+      background: var(--hover);
+      border-color: var(--edge);
+      box-shadow: var(--raised);
+    }
+
+    // The accent bar marks the current view: the bevel alone is too faint.
+    &[aria-current="page"] {
+      padding: 2px 7px 0 9px;
+      background: var(--pressed);
+      border-color: var(--edge);
+      color: var(--on-pressed);
+      box-shadow:
+        inset 0 -3px 0 var(--accent),
+        var(--sunken);
+    }
+  }
+}
+
+.tk-select {
+  min-height: var(--control-h);
+  padding: 0 var(--space-2);
+  background: var(--well);
+  border: 1px solid var(--edge);
+  border-radius: 0;
+  box-shadow: var(--sunken);
+  color: var(--text);
+  font: 400 var(--fs) / 1.35 var(--font-mono);
+
+  &:hover {
+    border-color: var(--text-muted);
+  }
+}
+
+@media (forced-colors: active) {
+  .tk-nav a[aria-current="page"] {
+    border-color: Highlight;
+    border-bottom-width: 4px;
+  }
+}
