@@ -41,7 +41,7 @@ describe("CockpitComponent Component", () => {
       test("THEN the component is rendered with dark assets", () => {
         mockedUseMediaQuery.mockReturnValue(true);
 
-        renderWithWrappers(<OverheadComponent />, { theme: "darkTheme" });
+        renderWithWrappers(<OverheadComponent />);
 
         const image = screen.getByAltText(EN.overhead_component.overheadPanel);
         expect(image).toBeInTheDocument();

@@ -3,7 +3,7 @@
 An interactive simulation of the Airbus A320 hydraulic system. Operate the overhead
 panel, inject failures, and watch the ECAM hydraulic page respond in real time.
 
-Built with React, TypeScript, MUI and Vite. The simulation runs in a Web Worker.
+Built with React, TypeScript, SCSS and Vite. The simulation runs in a Web Worker.
 
 This is an independent, educational project. It is not affiliated with, endorsed by or
 sponsored by Airbus. Airbus and A320 are trademarks of their respective owners.
@@ -41,6 +41,9 @@ Two views:
 - `/cockpit` — a full-window cockpit view with a reduced set of overhead controls and
   the ECAM embedded.
 
+Light, dark and high-contrast themes, in the bar at the top. By default the theme follows
+your system, and so do the day and night cockpit images.
+
 ## Development
 
 | Script                                  | What it does                    |
@@ -76,3 +79,6 @@ Known gaps:
 [MIT](LICENSE) for the code. The images in `src/assets/` are screenshots of a third-party
 flight simulator. The artwork in them belongs to that simulator's developers and is not
 covered by the MIT license.
+
+The fonts in `public/fonts/` are Atkinson Hyperlegible Next and Atkinson Hyperlegible Mono,
+under the SIL Open Font License 1.1. The license texts are next to them.
