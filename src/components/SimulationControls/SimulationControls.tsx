@@ -1,15 +1,3 @@
-import {
-  Container,
-  Paper,
-  Accordion,
-  AccordionSummary,
-  AccordionDetails,
-  Typography,
-  Box,
-  Tabs,
-  Tab,
-} from "@mui/material";
-import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
 import { useContext, useMemo, useState } from "react";
 import { OverheadPanel } from "./subComponents/OverheadPanel/OverheadPanel";
 import EN from "constants/EN.json";
@@ -25,12 +13,12 @@ import {
 import { RealTimeData } from "./subComponents/RealTimeData";
 import { FailureControls } from "./subComponents/FailureControls";
 import { HydraulicContext } from "context";
+import { Disclosure, Panel, Tabs } from "components/ui";
+import "./SimulationControls.scss";
 
 export const SimulationControls = () => {
-  const [expanded, setExpanded] = useState<string | false>(false);
-  const [selectedTab, setSelectedTab] = useState(0);
+  const [expanded, setExpanded] = useState<string | null>(null);
   const isMediumOrBelow = useMediaQuery("(max-width:900px)");
-  const isTabletOrBelow = useMediaQuery("(max-width:1280px)");
 
   const context = useContext(HydraulicContext);
   const hydraulicSystem = useHydraulicContext(context);
@@ -39,15 +27,6 @@ export const SimulationControls = () => {
     simControls: { resetSimulation, updateSettings },
     controls: { handlePumpButton, handleValveButton, handlePtuButton },
   } = hydraulicSystem;
-
-  const handleAccordionChange =
-    (panel: string) => (_: React.SyntheticEvent, isExpanded: boolean) => {
-      setExpanded(isExpanded ? panel : false);
-    };
-
-  const handleTabChange = (_: React.SyntheticEvent, newValue: number) => {
-    setSelectedTab(newValue);
-  };
 
   const failureManager = (system: HydraulicContextType) => {
     return {
@@ -82,7 +61,6 @@ export const SimulationControls = () => {
       {
         key: "simulation_controls",
         summary: EN.simulation_controls.title,
-        disabled: false,
         details: (
           <SimulationSettingsComponent
             onApplySettings={(updatedSettings: SimulationSettings) => {
@@ -97,13 +75,11 @@ export const SimulationControls = () => {
       {
         key: "real_time_data",
         summary: EN.real_time_data.title,
-        disabled: false,
         details: <RealTimeData />,
       },
       {
         key: "failures",
         summary: EN.failures.title,
-        disabled: false,
         details: (
           <FailureControls
             onTriggerLineLeak={onTriggerLineLeak}
@@ -125,146 +101,46 @@ export const SimulationControls = () => {
     ],
   );
 
+  const introduction = (
+    <p className="controls__text">{EN.simulation_controls.summary_text}</p>
+  );
+
   return (
-    <Container
-      sx={{
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        justifyContent: "center",
-        padding: { xs: 1, md: 2 },
-        width: { xs: "100%", md: "90%", lg: "auto" },
-        maxWidth: isTabletOrBelow ? "100%" : "450px",
-        height: "100%",
-      }}
-    >
-      <Paper
-        sx={{
-          width: "100%",
-          padding: { xs: 1, md: 2 },
-          boxShadow: { xs: 2, md: 4 },
-          maxHeight: "100%",
-        }}
-      >
-        {isMediumOrBelow ? (
-          <>
-            <Tabs
-              value={selectedTab}
-              onChange={handleTabChange}
-              variant="scrollable"
-              scrollButtons="auto"
-              sx={{
-                marginBottom: 2,
-                minHeight: "48px",
-                "& .MuiTab-root": {
-                  minWidth: "auto",
-                  fontSize: { xs: "0.75rem", sm: "0.9rem" },
-                  padding: { xs: 0.5, sm: 1 },
-                },
-              }}
+    <Panel title={EN.simulation_controls.panel_title}>
+      {isMediumOrBelow ? (
+        <Tabs
+          label={EN.simulation_controls.panel_title}
+          items={[
+            {
+              id: "introduction",
+              label: EN.simulation_controls.introduction,
+              content: introduction,
+            },
+            ...SECTION_LIST.map(({ key, summary, details }) => ({
+              id: key,
+              label: summary,
+              content: details,
+            })),
+          ]}
+        />
+      ) : (
+        <div className="controls">
+          {SECTION_LIST.map(({ key, summary, details }) => (
+            <Disclosure
+              key={key}
+              title={summary}
+              open={expanded === key}
+              onOpenChange={(open) => setExpanded(open ? key : null)}
             >
-              <Tab label="Introduction" />
-              {SECTION_LIST.map((section) => (
-                <Tab
-                  key={section.key}
-                  label={section.summary}
-                  disabled={section.disabled}
-                  sx={{
-                    fontSize: { xs: "0.75rem", sm: "0.9rem" },
-                  }}
-                />
-              ))}
-            </Tabs>
-            <Box sx={{ padding: { xs: 1, md: 2 } }}>
-              {selectedTab === 0 ? (
-                <Box sx={{ padding: { xs: 1, md: 2 } }}>
-                  <Typography
-                    variant="h6"
-                    sx={{ fontSize: { xs: "1rem", md: "1.5rem" } }}
-                  >
-                    {EN.simulation_controls.summary_title}
-                  </Typography>
-                  <Typography
-                    variant="body1"
-                    sx={{
-                      fontSize: { xs: "0.8rem", md: "1rem" },
-                      overflowY: "auto",
-                      maxHeight: "100%",
-                    }}
-                  >
-                    {EN.simulation_controls.summary_text}
-                  </Typography>
-                </Box>
-              ) : (
-                SECTION_LIST[selectedTab - 1]?.details
-              )}
-            </Box>
-          </>
-        ) : (
-          <>
-            {SECTION_LIST.map((section) => (
-              <Accordion
-                key={section.key}
-                expanded={expanded === section.key}
-                onChange={handleAccordionChange(section.key)}
-                sx={{
-                  "& .MuiAccordionSummary-content": {
-                    flexDirection: { xs: "column", md: "row" },
-                  },
-                  marginBottom: { xs: 1, md: 2 },
-                }}
-              >
-                <AccordionSummary
-                  disabled={section.disabled}
-                  expandIcon={<ExpandMoreIcon />}
-                >
-                  <Typography
-                    variant="h6"
-                    sx={{ fontSize: { xs: "1rem", md: "1.25rem" } }}
-                  >
-                    {section.summary}
-                  </Typography>
-                </AccordionSummary>
-                <AccordionDetails
-                  sx={{
-                    padding: { xs: 1, md: 2 },
-                    maxHeight: { xs: "200px", md: "300px" },
-                    overflowY: "auto",
-                  }}
-                >
-                  {section.details}
-                </AccordionDetails>
-              </Accordion>
-            ))}
-            <Box
-              className="right-container__header"
-              sx={{
-                marginTop: "auto",
-                maxHeight: { xs: "150px", md: "none" },
-                overflowY: "auto",
-                padding: { xs: 1, md: 2 },
-              }}
-            >
-              <Typography
-                variant="h6"
-                sx={{ fontSize: { xs: "1rem", md: "1.5rem" } }}
-              >
-                {EN.simulation_controls.summary_title}
-              </Typography>
-              <Typography
-                variant="body1"
-                sx={{
-                  fontSize: { xs: "0.8rem", md: "1rem" },
-                  overflowY: "auto",
-                  maxHeight: "100%",
-                }}
-              >
-                {EN.simulation_controls.summary_text}
-              </Typography>
-            </Box>
-          </>
-        )}
-      </Paper>
-    </Container>
+              {details}
+            </Disclosure>
+          ))}
+          <h3 className="controls__title">
+            {EN.simulation_controls.summary_title}
+          </h3>
+          {introduction}
+        </div>
+      )}
+    </Panel>
   );
 };

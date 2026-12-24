@@ -27,1544 +27,1386 @@ exports[`App Component > GIVEN the component is rendered > THEN it gets rendered
     <div
       class="right-container"
     >
-      <div
-        class="MuiContainer-root MuiContainer-maxWidthLg css-1nlqkjh-MuiContainer-root"
+      <section
+        aria-labelledby=":r0:"
+        class="tk-panel"
       >
+        <h2
+          class="tk-panel__title"
+          id=":r0:"
+        >
+          Controls
+        </h2>
         <div
-          class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 css-s1cdoc-MuiPaper-root"
-          style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+          class="tk-panel__body"
         >
           <div
-            class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters css-128c8mo-MuiPaper-root-MuiAccordion-root"
-            style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+            class="controls"
           >
-            <h3
-              class="MuiAccordion-heading css-cy7rkm-MuiAccordion-heading"
+            <div
+              class="tk-disclosure"
             >
+              <h3>
+                <button
+                  aria-controls=":r1:"
+                  aria-expanded="false"
+                  class="tk-disclosure__button"
+                  type="button"
+                >
+                  Overhead Panel
+                </button>
+              </h3>
               <div
-                aria-expanded="false"
-                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-jineix-MuiButtonBase-root-MuiAccordionSummary-root"
-                role="button"
-                tabindex="0"
+                class="tk-disclosure__content"
+                hidden=""
+                id=":r1:"
               >
                 <div
-                  class="MuiAccordionSummary-content MuiAccordionSummary-contentGutters css-7iurs7-MuiAccordionSummary-content"
+                  class="MuiBox-root css-1et8dn9"
                 >
                   <h6
-                    class="MuiTypography-root MuiTypography-h6 css-fk0zhv-MuiTypography-root"
+                    class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
+                    style="--Typography-textAlign: center;"
                   >
-                    Overhead Panel
+                    Hydraulic Pumps
                   </h6>
-                </div>
-                <div
-                  class="MuiAccordionSummary-expandIconWrapper css-1wqf3nl-MuiAccordionSummary-expandIconWrapper"
-                >
-                  <svg
-                    aria-hidden="true"
-                    class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
-                    data-testid="ExpandMoreIcon"
-                    focusable="false"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"
-                    />
-                  </svg>
-                </div>
-              </div>
-            </h3>
-            <div
-              class="MuiCollapse-root MuiCollapse-vertical MuiCollapse-hidden css-cwrbtg-MuiCollapse-root"
-              style="min-height: 0px;"
-            >
-              <div
-                class="MuiCollapse-wrapper MuiCollapse-vertical css-1x6hinx-MuiCollapse-wrapper"
-              >
-                <div
-                  class="MuiCollapse-wrapperInner MuiCollapse-vertical css-1i4ywhz-MuiCollapse-wrapperInner"
-                >
                   <div
-                    class="MuiAccordion-region"
-                    role="region"
+                    class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
                   >
                     <div
-                      class="MuiAccordionDetails-root css-1p9esvk-MuiAccordionDetails-root"
+                      class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
                     >
-                      <div
-                        class="MuiBox-root css-1et8dn9"
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
+                        id="eng1-pump"
+                        tabindex="0"
+                        type="button"
                       >
-                        <h6
-                          class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
-                          style="--Typography-textAlign: center;"
-                        >
-                          Hydraulic Pumps
-                        </h6>
-                        <div
-                          class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
-                        >
-                          <div
-                            class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
-                              id="eng1-pump"
-                              tabindex="0"
-                              type="button"
-                            >
-                              ENG 1 Pump
-                            </button>
-                          </div>
-                          <div
-                            class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
-                              id="elec-pump"
-                              tabindex="0"
-                              type="button"
-                            >
-                              Blue Pump
-                            </button>
-                          </div>
-                          <div
-                            class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
-                              id="eng2-pump"
-                              tabindex="0"
-                              type="button"
-                            >
-                              ENG 2 Pump
-                            </button>
-                          </div>
-                          <div
-                            class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
-                              id="rat-man-on"
-                              tabindex="0"
-                              type="button"
-                            >
-                              RAM MAN
-                            </button>
-                          </div>
-                          <div
-                            class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
-                              id="elec-pump-2"
-                              tabindex="0"
-                              type="button"
-                            >
-                              Y Elec Pump
-                            </button>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        class="MuiBox-root css-1et8dn9"
+                        ENG 1 Pump
+                      </button>
+                    </div>
+                    <div
+                      class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+                    >
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
+                        id="elec-pump"
+                        tabindex="0"
+                        type="button"
                       >
-                        <h6
-                          class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
-                          style="--Typography-textAlign: center;"
-                        >
-                          Engine Fire Valves
-                        </h6>
-                        <div
-                          class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
-                        >
-                          <div
-                            class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
-                              id="eng1-valve"
-                              tabindex="0"
-                              type="button"
-                            >
-                              ENG 1 Valve
-                            </button>
-                          </div>
-                          <div
-                            class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
-                              id="eng2-valve"
-                              tabindex="0"
-                              type="button"
-                            >
-                              ENG 2 Valve
-                            </button>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        class="MuiBox-root css-1et8dn9"
+                        Blue Pump
+                      </button>
+                    </div>
+                    <div
+                      class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+                    >
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
+                        id="eng2-pump"
+                        tabindex="0"
+                        type="button"
                       >
-                        <h6
-                          class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
-                          style="--Typography-textAlign: center;"
-                        >
-                          PTUs
-                        </h6>
-                        <div
-                          class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
-                        >
-                          <div
-                            class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
-                              id="ptu-auto"
-                              tabindex="0"
-                              type="button"
-                            >
-                              PTU (auto)
-                            </button>
-                          </div>
-                        </div>
-                      </div>
+                        ENG 2 Pump
+                      </button>
+                    </div>
+                    <div
+                      class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+                    >
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
+                        id="rat-man-on"
+                        tabindex="0"
+                        type="button"
+                      >
+                        RAM MAN
+                      </button>
+                    </div>
+                    <div
+                      class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+                    >
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
+                        id="elec-pump-2"
+                        tabindex="0"
+                        type="button"
+                      >
+                        Y Elec Pump
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="MuiBox-root css-1et8dn9"
+                >
+                  <h6
+                    class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
+                    style="--Typography-textAlign: center;"
+                  >
+                    Engine Fire Valves
+                  </h6>
+                  <div
+                    class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
+                  >
+                    <div
+                      class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
+                    >
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
+                        id="eng1-valve"
+                        tabindex="0"
+                        type="button"
+                      >
+                        ENG 1 Valve
+                      </button>
+                    </div>
+                    <div
+                      class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
+                    >
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
+                        id="eng2-valve"
+                        tabindex="0"
+                        type="button"
+                      >
+                        ENG 2 Valve
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="MuiBox-root css-1et8dn9"
+                >
+                  <h6
+                    class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
+                    style="--Typography-textAlign: center;"
+                  >
+                    PTUs
+                  </h6>
+                  <div
+                    class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
+                  >
+                    <div
+                      class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
+                    >
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-1ypncw4-MuiButtonBase-root-MuiButton-root"
+                        id="ptu-auto"
+                        tabindex="0"
+                        type="button"
+                      >
+                        PTU (auto)
+                      </button>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-          <div
-            class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters css-128c8mo-MuiPaper-root-MuiAccordion-root"
-            style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
-          >
-            <h3
-              class="MuiAccordion-heading css-cy7rkm-MuiAccordion-heading"
-            >
-              <div
-                aria-expanded="false"
-                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-jineix-MuiButtonBase-root-MuiAccordionSummary-root"
-                role="button"
-                tabindex="0"
-              >
-                <div
-                  class="MuiAccordionSummary-content MuiAccordionSummary-contentGutters css-7iurs7-MuiAccordionSummary-content"
-                >
-                  <h6
-                    class="MuiTypography-root MuiTypography-h6 css-fk0zhv-MuiTypography-root"
-                  >
-                    Simulation Controls
-                  </h6>
-                </div>
-                <div
-                  class="MuiAccordionSummary-expandIconWrapper css-1wqf3nl-MuiAccordionSummary-expandIconWrapper"
-                >
-                  <svg
-                    aria-hidden="true"
-                    class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
-                    data-testid="ExpandMoreIcon"
-                    focusable="false"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"
-                    />
-                  </svg>
-                </div>
-              </div>
-            </h3>
             <div
-              class="MuiCollapse-root MuiCollapse-vertical MuiCollapse-hidden css-cwrbtg-MuiCollapse-root"
-              style="min-height: 0px;"
+              class="tk-disclosure"
             >
+              <h3>
+                <button
+                  aria-controls=":r2:"
+                  aria-expanded="false"
+                  class="tk-disclosure__button"
+                  type="button"
+                >
+                  Simulation Controls
+                </button>
+              </h3>
               <div
-                class="MuiCollapse-wrapper MuiCollapse-vertical css-1x6hinx-MuiCollapse-wrapper"
+                class="tk-disclosure__content"
+                hidden=""
+                id=":r2:"
               >
                 <div
-                  class="MuiCollapse-wrapperInner MuiCollapse-vertical css-1i4ywhz-MuiCollapse-wrapperInner"
+                  class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 css-rxyim6-MuiPaper-root"
+                  style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
                 >
-                  <div
-                    class="MuiAccordion-region"
-                    role="region"
+                  <form
+                    class="MuiBox-root css-0"
                   >
                     <div
-                      class="MuiAccordionDetails-root css-1p9esvk-MuiAccordionDetails-root"
+                      class="MuiBox-root css-178yklu"
                     >
-                      <div
-                        class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 css-rxyim6-MuiPaper-root"
-                        style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+                      <h6
+                        class="MuiTypography-root MuiTypography-h6 css-5fnhct-MuiTypography-root"
                       >
-                        <form
-                          class="MuiBox-root css-0"
+                        Reservoir Starting Levels
+                      </h6>
+                      <div
+                        class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-1nck0i5-MuiGrid2-root"
+                      >
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
                         >
                           <div
-                            class="MuiBox-root css-178yklu"
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
                           >
-                            <h6
-                              class="MuiTypography-root MuiTypography-h6 css-5fnhct-MuiTypography-root"
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":r3:"
+                              id=":r3:-label"
                             >
-                              Reservoir Starting Levels
-                            </h6>
+                              green L
+                            </label>
                             <div
-                              class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-1nck0i5-MuiGrid2-root"
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
                             >
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="reservoireStartingLevels-green"
+                                id=":r3:"
+                                min="0"
+                                type="number"
+                                value="3500"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
                               >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                                <legend
+                                  class="css-w1u3ce"
                                 >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r0:"
-                                    id=":r0:-label"
-                                  >
+                                  <span>
                                     green L
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="reservoireStartingLevels-green"
-                                      id=":r0:"
-                                      min="0"
-                                      type="number"
-                                      value="3500"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          green L
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r1:"
-                                    id=":r1:-label"
-                                  >
-                                    yellow L
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="reservoireStartingLevels-yellow"
-                                      id=":r1:"
-                                      min="0"
-                                      type="number"
-                                      value="4000"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          yellow L
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r2:"
-                                    id=":r2:-label"
-                                  >
-                                    blue L
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="reservoireStartingLevels-blue"
-                                      id=":r2:"
-                                      min="0"
-                                      type="number"
-                                      value="3000"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          blue L
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
+                                  </span>
+                                </legend>
+                              </fieldset>
                             </div>
                           </div>
-                          <div
-                            class="MuiBox-root css-178yklu"
-                          >
-                            <h6
-                              class="MuiTypography-root MuiTypography-h6 css-5fnhct-MuiTypography-root"
-                            >
-                              Reservoir Leakage Rates
-                            </h6>
-                            <div
-                              class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-1nck0i5-MuiGrid2-root"
-                            >
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r3:"
-                                    id=":r3:-label"
-                                  >
-                                    green L/s
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="reservoireLeakageRates-green"
-                                      id=":r3:"
-                                      min="0"
-                                      type="number"
-                                      value="0.5"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          green L/s
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r4:"
-                                    id=":r4:-label"
-                                  >
-                                    yellow L/s
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="reservoireLeakageRates-yellow"
-                                      id=":r4:"
-                                      min="0"
-                                      type="number"
-                                      value="0.5"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          yellow L/s
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r5:"
-                                    id=":r5:-label"
-                                  >
-                                    blue L/s
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="reservoireLeakageRates-blue"
-                                      id=":r5:"
-                                      min="0"
-                                      type="number"
-                                      value="0.5"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          blue L/s
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            class="MuiBox-root css-178yklu"
-                          >
-                            <h6
-                              class="MuiTypography-root MuiTypography-h6 css-5fnhct-MuiTypography-root"
-                            >
-                              Pump Max Flow Rates
-                            </h6>
-                            <div
-                              class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-1nck0i5-MuiGrid2-root"
-                            >
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r6:"
-                                    id=":r6:-label"
-                                  >
-                                    engine1 PSI
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="pumpMaxFlowRates-engine1"
-                                      id=":r6:"
-                                      min="0"
-                                      type="number"
-                                      value="3150"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          engine1 PSI
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r7:"
-                                    id=":r7:-label"
-                                  >
-                                    engine2 PSI
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="pumpMaxFlowRates-engine2"
-                                      id=":r7:"
-                                      min="0"
-                                      type="number"
-                                      value="3150"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          engine2 PSI
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r8:"
-                                    id=":r8:-label"
-                                  >
-                                    blueElectricPump PSI
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="pumpMaxFlowRates-blueElectricPump"
-                                      id=":r8:"
-                                      min="0"
-                                      type="number"
-                                      value="3150"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          blueElectricPump PSI
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":r9:"
-                                    id=":r9:-label"
-                                  >
-                                    yellowElectricPump PSI
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="pumpMaxFlowRates-yellowElectricPump"
-                                      id=":r9:"
-                                      min="0"
-                                      type="number"
-                                      value="3150"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          yellowElectricPump PSI
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":ra:"
-                                    id=":ra:-label"
-                                  >
-                                    ramAirTurbine PSI
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="pumpMaxFlowRates-ramAirTurbine"
-                                      id=":ra:"
-                                      min="0"
-                                      type="number"
-                                      value="3000"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          ramAirTurbine PSI
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            class="MuiBox-root css-178yklu"
-                          >
-                            <h6
-                              class="MuiTypography-root MuiTypography-h6 css-5fnhct-MuiTypography-root"
-                            >
-                              Other Settings
-                            </h6>
-                            <div
-                              class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-1nck0i5-MuiGrid2-root"
-                            >
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":rb:"
-                                    id=":rb:-label"
-                                  >
-                                    Line Max Pressure 
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="other-hydraulicLineMaxPressure"
-                                      id=":rb:"
-                                      min="0"
-                                      type="number"
-                                      value="3000"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          Line Max Pressure 
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":rc:"
-                                    id=":rc:-label"
-                                  >
-                                    PTU Threshold 
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="other-ptuThreshold"
-                                      id=":rc:"
-                                      min="0"
-                                      type="number"
-                                      value="500"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          PTU Threshold 
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":rd:"
-                                    id=":rd:-label"
-                                  >
-                                    Air Temperature (°C) 
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="other-airTemperature"
-                                      id=":rd:"
-                                      min="0"
-                                      type="number"
-                                      value="20"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          Air Temperature (°C) 
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                              <div
-                                class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
-                              >
-                                <div
-                                  class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
-                                >
-                                  <label
-                                    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
-                                    data-shrink="true"
-                                    for=":re:"
-                                    id=":re:-label"
-                                  >
-                                    Speed ms/Step 
-                                  </label>
-                                  <div
-                                    class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
-                                  >
-                                    <input
-                                      aria-invalid="false"
-                                      class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
-                                      data-testid="other-speed"
-                                      id=":re:"
-                                      min="0"
-                                      type="number"
-                                      value="100"
-                                    />
-                                    <fieldset
-                                      aria-hidden="true"
-                                      class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
-                                    >
-                                      <legend
-                                        class="css-w1u3ce"
-                                      >
-                                        <span>
-                                          Speed ms/Step 
-                                        </span>
-                                      </legend>
-                                    </fieldset>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                          <div
-                            class="MuiBox-root css-vnm1sd"
-                          >
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary css-qwqwzf-MuiButtonBase-root-MuiButton-root"
-                              tabindex="0"
-                              type="button"
-                            >
-                              Apply
-                            </button>
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-outlinedSecondary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-colorSecondary MuiButton-root MuiButton-outlined MuiButton-outlinedSecondary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-colorSecondary css-1ll68wd-MuiButtonBase-root-MuiButton-root"
-                              tabindex="0"
-                              type="button"
-                            >
-                              Reset
-                            </button>
-                            <button
-                              class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-outlinedSecondary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-colorSecondary MuiButton-root MuiButton-outlined MuiButton-outlinedSecondary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-colorSecondary css-1ll68wd-MuiButtonBase-root-MuiButton-root"
-                              tabindex="0"
-                              type="button"
-                            >
-                              Pause
-                            </button>
-                          </div>
-                        </form>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters css-128c8mo-MuiPaper-root-MuiAccordion-root"
-            style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
-          >
-            <h3
-              class="MuiAccordion-heading css-cy7rkm-MuiAccordion-heading"
-            >
-              <div
-                aria-expanded="false"
-                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-jineix-MuiButtonBase-root-MuiAccordionSummary-root"
-                role="button"
-                tabindex="0"
-              >
-                <div
-                  class="MuiAccordionSummary-content MuiAccordionSummary-contentGutters css-7iurs7-MuiAccordionSummary-content"
-                >
-                  <h6
-                    class="MuiTypography-root MuiTypography-h6 css-fk0zhv-MuiTypography-root"
-                  >
-                    Real Time Data
-                  </h6>
-                </div>
-                <div
-                  class="MuiAccordionSummary-expandIconWrapper css-1wqf3nl-MuiAccordionSummary-expandIconWrapper"
-                >
-                  <svg
-                    aria-hidden="true"
-                    class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
-                    data-testid="ExpandMoreIcon"
-                    focusable="false"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"
-                    />
-                  </svg>
-                </div>
-              </div>
-            </h3>
-            <div
-              class="MuiCollapse-root MuiCollapse-vertical MuiCollapse-hidden css-cwrbtg-MuiCollapse-root"
-              style="min-height: 0px;"
-            >
-              <div
-                class="MuiCollapse-wrapper MuiCollapse-vertical css-1x6hinx-MuiCollapse-wrapper"
-              >
-                <div
-                  class="MuiCollapse-wrapperInner MuiCollapse-vertical css-1i4ywhz-MuiCollapse-wrapperInner"
-                >
-                  <div
-                    class="MuiAccordion-region"
-                    role="region"
-                  >
-                    <div
-                      class="MuiAccordionDetails-root css-1p9esvk-MuiAccordionDetails-root"
-                    >
-                      <div
-                        class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiTableContainer-root css-656pns-MuiPaper-root-MuiTableContainer-root"
-                        style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
-                      >
-                        <h6
-                          class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-16ywj6e-MuiTypography-root"
-                          style="--Typography-textAlign: center;"
-                        >
-                          Simulation Data
-                        </h6>
-                        <table
-                          aria-label="color-based simulation data table"
-                          class="MuiTable-root css-14r8pf9-MuiTable-root"
-                        >
-                          <thead
-                            class="MuiTableHead-root css-1a7iywq-MuiTableHead-root"
-                          >
-                            <tr
-                              class="MuiTableRow-root MuiTableRow-head css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                scope="col"
-                              >
-                                Parameter
-                              </th>
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                scope="col"
-                              >
-                                Green
-                              </th>
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                scope="col"
-                              >
-                                Yellow
-                              </th>
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                scope="col"
-                              >
-                                Blue
-                              </th>
-                            </tr>
-                          </thead>
-                          <tbody
-                            class="MuiTableBody-root css-gmh7jj-MuiTableBody-root"
-                          >
-                            <tr
-                              class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                scope="row"
-                              >
-                                Reservoir Levels (%)
-                              </th>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-reservoir_levels_%-green"
-                              >
-                                70.00
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-reservoir_levels_%-yellow"
-                              >
-                                80.00
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-reservoir_levels_%-blue"
-                              >
-                                60.00
-                              </td>
-                            </tr>
-                            <tr
-                              class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                scope="row"
-                              >
-                                Pressure (PSI)
-                              </th>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-pressure_psi-green"
-                              >
-                                0
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-pressure_psi-yellow"
-                              >
-                                0
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-pressure_psi-blue"
-                              >
-                                0
-                              </td>
-                            </tr>
-                          </tbody>
-                        </table>
-                        <br />
-                        <table
-                          aria-label="engine-based simulation data table"
-                          class="MuiTable-root css-14r8pf9-MuiTable-root"
-                        >
-                          <thead
-                            class="MuiTableHead-root css-1a7iywq-MuiTableHead-root"
-                          >
-                            <tr
-                              class="MuiTableRow-root MuiTableRow-head css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                scope="col"
-                              >
-                                Parameter
-                              </th>
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                data-testid="realTimeData-engine1-header"
-                                scope="col"
-                              >
-                                engine1
-                              </th>
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                data-testid="realTimeData-engine2-header"
-                                scope="col"
-                              >
-                                engine2
-                              </th>
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                data-testid="realTimeData-ramairturbine-header"
-                                scope="col"
-                              >
-                                ramAirTurbine
-                              </th>
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                data-testid="realTimeData-blueelectricpump-header"
-                                scope="col"
-                              >
-                                blueElectricPump
-                              </th>
-                              <th
-                                class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
-                                data-testid="realTimeData-yellowelectricpump-header"
-                                scope="col"
-                              >
-                                yellowElectricPump
-                              </th>
-                            </tr>
-                          </thead>
-                          <tbody
-                            class="MuiTableBody-root css-gmh7jj-MuiTableBody-root"
-                          >
-                            <tr
-                              class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                scope="row"
-                              >
-                                Pump Status
-                              </th>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-pump_status-engine1"
-                              >
-                                Active
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-pump_status-engine2"
-                              >
-                                Active
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-pump_status-ramairturbine"
-                              >
-                                Inactive
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-pump_status-blueelectricpump"
-                              >
-                                Active
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-pump_status-yellowelectricpump"
-                              >
-                                Inactive
-                              </td>
-                            </tr>
-                            <tr
-                              class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                scope="row"
-                              >
-                                Valve Status
-                              </th>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-valve_status-engine1"
-                              >
-                                Open
-                              </td>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                data-testid="realTimeData-valve_status-engine2"
-                              >
-                                Open
-                              </td>
-                            </tr>
-                          </tbody>
-                        </table>
-                        <br />
-                        <table
-                          aria-label="other-settings simulation data table"
-                          class="MuiTable-root css-14r8pf9-MuiTable-root"
-                        >
-                          <tbody
-                            class="MuiTableBody-root css-gmh7jj-MuiTableBody-root"
-                          >
-                            <tr
-                              class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                scope="row"
-                              >
-                                Air Temperature (°C)
-                              </th>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                colspan="3"
-                                data-testid="realTimeData-air_temperature_c"
-                              >
-                                20
-                              </td>
-                            </tr>
-                            <tr
-                              class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                scope="row"
-                              >
-                                PTU Threshold
-                              </th>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                colspan="3"
-                                data-testid="realTimeData-ptu_threshold"
-                              >
-                                500
-                              </td>
-                            </tr>
-                            <tr
-                              class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                scope="row"
-                              >
-                                System Speed
-                              </th>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                colspan="3"
-                                data-testid="realTimeData-system_speed"
-                              >
-                                100
-                              </td>
-                            </tr>
-                            <tr
-                              class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
-                            >
-                              <th
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                scope="row"
-                              >
-                                Gross Weight
-                              </th>
-                              <td
-                                class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
-                                colspan="3"
-                                data-testid="realTimeData-gross_weight"
-                              >
-                                50000
-                              </td>
-                            </tr>
-                          </tbody>
-                        </table>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiAccordion-root MuiAccordion-rounded MuiAccordion-gutters css-128c8mo-MuiPaper-root-MuiAccordion-root"
-            style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
-          >
-            <h3
-              class="MuiAccordion-heading css-cy7rkm-MuiAccordion-heading"
-            >
-              <div
-                aria-expanded="false"
-                class="MuiButtonBase-root MuiAccordionSummary-root MuiAccordionSummary-gutters css-jineix-MuiButtonBase-root-MuiAccordionSummary-root"
-                role="button"
-                tabindex="0"
-              >
-                <div
-                  class="MuiAccordionSummary-content MuiAccordionSummary-contentGutters css-7iurs7-MuiAccordionSummary-content"
-                >
-                  <h6
-                    class="MuiTypography-root MuiTypography-h6 css-fk0zhv-MuiTypography-root"
-                  >
-                    Failures
-                  </h6>
-                </div>
-                <div
-                  class="MuiAccordionSummary-expandIconWrapper css-1wqf3nl-MuiAccordionSummary-expandIconWrapper"
-                >
-                  <svg
-                    aria-hidden="true"
-                    class="MuiSvgIcon-root MuiSvgIcon-fontSizeMedium css-1umw9bq-MuiSvgIcon-root"
-                    data-testid="ExpandMoreIcon"
-                    focusable="false"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"
-                    />
-                  </svg>
-                </div>
-              </div>
-            </h3>
-            <div
-              class="MuiCollapse-root MuiCollapse-vertical MuiCollapse-hidden css-cwrbtg-MuiCollapse-root"
-              style="min-height: 0px;"
-            >
-              <div
-                class="MuiCollapse-wrapper MuiCollapse-vertical css-1x6hinx-MuiCollapse-wrapper"
-              >
-                <div
-                  class="MuiCollapse-wrapperInner MuiCollapse-vertical css-1i4ywhz-MuiCollapse-wrapperInner"
-                >
-                  <div
-                    class="MuiAccordion-region"
-                    role="region"
-                  >
-                    <div
-                      class="MuiAccordionDetails-root css-1p9esvk-MuiAccordionDetails-root"
-                    >
-                      <div
-                        class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 css-16y3qin-MuiPaper-root"
-                        style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
-                      >
-                        <h6
-                          class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-16ywj6e-MuiTypography-root"
-                          style="--Typography-textAlign: center;"
-                        >
-                          Trigger Failures
-                        </h6>
+                        </div>
                         <div
-                          class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-1 css-octady-MuiGrid2-root"
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
                         >
                           <div
-                            class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row css-zgckm0-MuiGrid2-root"
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
                           >
-                            <div
-                              class="MuiGrid2-root MuiGrid2-direction-xs-row css-1phklie-MuiGrid2-root"
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":r4:"
+                              id=":r4:-label"
                             >
-                              <h6
-                                class="MuiTypography-root MuiTypography-subtitle2 MuiTypography-alignCenter css-1slyv21-MuiTypography-root"
-                                style="--Typography-textAlign: center;"
-                              >
-                                Pump Failures
-                              </h6>
-                            </div>
+                              yellow L
+                            </label>
                             <div
-                              class="MuiGrid2-root MuiGrid2-direction-xs-row css-11x6yka-MuiGrid2-root"
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
                             >
-                              <div
-                                class="MuiBox-root css-itq5b1"
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="reservoireStartingLevels-yellow"
+                                id=":r4:"
+                                min="0"
+                                type="number"
+                                value="4000"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
                               >
-                                <button
-                                  class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
-                                  data-testid="button-onTriggerPumpFailure-engine1"
-                                  tabindex="0"
-                                  type="button"
+                                <legend
+                                  class="css-w1u3ce"
                                 >
-                                  Eng 1
-                                </button>
-                                <button
-                                  class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
-                                  data-testid="button-onTriggerPumpFailure-engine2"
-                                  tabindex="0"
-                                  type="button"
-                                >
-                                  Eng 2
-                                </button>
-                                <button
-                                  class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
-                                  data-testid="button-onTriggerPumpFailure-blueElectricPump"
-                                  tabindex="0"
-                                  type="button"
-                                >
-                                  Eng 3
-                                </button>
-                              </div>
+                                  <span>
+                                    yellow L
+                                  </span>
+                                </legend>
+                              </fieldset>
                             </div>
                           </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
                           <div
-                            class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row css-zgckm0-MuiGrid2-root"
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
                           >
-                            <div
-                              class="MuiGrid2-root MuiGrid2-direction-xs-row css-1phklie-MuiGrid2-root"
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":r5:"
+                              id=":r5:-label"
                             >
-                              <h6
-                                class="MuiTypography-root MuiTypography-subtitle2 MuiTypography-alignCenter css-1slyv21-MuiTypography-root"
-                                style="--Typography-textAlign: center;"
-                              >
-                                Valve Failures
-                              </h6>
-                            </div>
+                              blue L
+                            </label>
                             <div
-                              class="MuiGrid2-root MuiGrid2-direction-xs-row css-11x6yka-MuiGrid2-root"
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
                             >
-                              <div
-                                class="MuiBox-root css-itq5b1"
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="reservoireStartingLevels-blue"
+                                id=":r5:"
+                                min="0"
+                                type="number"
+                                value="3000"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
                               >
-                                <button
-                                  class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
-                                  data-testid="button-onTriggerValveFailure-engine1"
-                                  tabindex="0"
-                                  type="button"
+                                <legend
+                                  class="css-w1u3ce"
                                 >
-                                  Eng 1
-                                </button>
-                                <button
-                                  class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
-                                  data-testid="button-onTriggerValveFailure-engine2"
-                                  tabindex="0"
-                                  type="button"
-                                >
-                                  Eng 2
-                                </button>
-                              </div>
+                                  <span>
+                                    blue L
+                                  </span>
+                                </legend>
+                              </fieldset>
                             </div>
                           </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="MuiBox-root css-178yklu"
+                    >
+                      <h6
+                        class="MuiTypography-root MuiTypography-h6 css-5fnhct-MuiTypography-root"
+                      >
+                        Reservoir Leakage Rates
+                      </h6>
+                      <div
+                        class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-1nck0i5-MuiGrid2-root"
+                      >
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
                           <div
-                            class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row css-zgckm0-MuiGrid2-root"
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
                           >
-                            <div
-                              class="MuiGrid2-root MuiGrid2-direction-xs-row css-1phklie-MuiGrid2-root"
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":r6:"
+                              id=":r6:-label"
                             >
-                              <h6
-                                class="MuiTypography-root MuiTypography-subtitle2 MuiTypography-alignCenter css-1slyv21-MuiTypography-root"
-                                style="--Typography-textAlign: center;"
-                              >
-                                Line Leaks
-                              </h6>
-                            </div>
+                              green L/s
+                            </label>
                             <div
-                              class="MuiGrid2-root MuiGrid2-direction-xs-row css-11x6yka-MuiGrid2-root"
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
                             >
-                              <div
-                                class="MuiBox-root css-itq5b1"
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="reservoireLeakageRates-green"
+                                id=":r6:"
+                                min="0"
+                                type="number"
+                                value="0.5"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
                               >
-                                <button
-                                  class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
-                                  data-testid="button-onTriggerLineLeak-green"
-                                  tabindex="0"
-                                  type="button"
+                                <legend
+                                  class="css-w1u3ce"
                                 >
-                                  Green
-                                </button>
-                                <button
-                                  class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
-                                  data-testid="button-onTriggerLineLeak-yellow"
-                                  tabindex="0"
-                                  type="button"
-                                >
-                                  Yellow
-                                </button>
-                                <button
-                                  class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
-                                  data-testid="button-onTriggerLineLeak-blue"
-                                  tabindex="0"
-                                  type="button"
-                                >
-                                  Blue
-                                </button>
-                              </div>
+                                  <span>
+                                    green L/s
+                                  </span>
+                                </legend>
+                              </fieldset>
                             </div>
                           </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":r7:"
+                              id=":r7:-label"
+                            >
+                              yellow L/s
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="reservoireLeakageRates-yellow"
+                                id=":r7:"
+                                min="0"
+                                type="number"
+                                value="0.5"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    yellow L/s
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":r8:"
+                              id=":r8:-label"
+                            >
+                              blue L/s
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="reservoireLeakageRates-blue"
+                                id=":r8:"
+                                min="0"
+                                type="number"
+                                value="0.5"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    blue L/s
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="MuiBox-root css-178yklu"
+                    >
+                      <h6
+                        class="MuiTypography-root MuiTypography-h6 css-5fnhct-MuiTypography-root"
+                      >
+                        Pump Max Flow Rates
+                      </h6>
+                      <div
+                        class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-1nck0i5-MuiGrid2-root"
+                      >
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":r9:"
+                              id=":r9:-label"
+                            >
+                              engine1 PSI
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="pumpMaxFlowRates-engine1"
+                                id=":r9:"
+                                min="0"
+                                type="number"
+                                value="3150"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    engine1 PSI
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":ra:"
+                              id=":ra:-label"
+                            >
+                              engine2 PSI
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="pumpMaxFlowRates-engine2"
+                                id=":ra:"
+                                min="0"
+                                type="number"
+                                value="3150"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    engine2 PSI
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":rb:"
+                              id=":rb:-label"
+                            >
+                              blueElectricPump PSI
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="pumpMaxFlowRates-blueElectricPump"
+                                id=":rb:"
+                                min="0"
+                                type="number"
+                                value="3150"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    blueElectricPump PSI
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":rc:"
+                              id=":rc:-label"
+                            >
+                              yellowElectricPump PSI
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="pumpMaxFlowRates-yellowElectricPump"
+                                id=":rc:"
+                                min="0"
+                                type="number"
+                                value="3150"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    yellowElectricPump PSI
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":rd:"
+                              id=":rd:-label"
+                            >
+                              ramAirTurbine PSI
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="pumpMaxFlowRates-ramAirTurbine"
+                                id=":rd:"
+                                min="0"
+                                type="number"
+                                value="3000"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    ramAirTurbine PSI
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="MuiBox-root css-178yklu"
+                    >
+                      <h6
+                        class="MuiTypography-root MuiTypography-h6 css-5fnhct-MuiTypography-root"
+                      >
+                        Other Settings
+                      </h6>
+                      <div
+                        class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-1nck0i5-MuiGrid2-root"
+                      >
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":re:"
+                              id=":re:-label"
+                            >
+                              Line Max Pressure 
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="other-hydraulicLineMaxPressure"
+                                id=":re:"
+                                min="0"
+                                type="number"
+                                value="3000"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    Line Max Pressure 
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":rf:"
+                              id=":rf:-label"
+                            >
+                              PTU Threshold 
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="other-ptuThreshold"
+                                id=":rf:"
+                                min="0"
+                                type="number"
+                                value="500"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    PTU Threshold 
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":rg:"
+                              id=":rg:-label"
+                            >
+                              Air Temperature (°C) 
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="other-airTemperature"
+                                id=":rg:"
+                                min="0"
+                                type="number"
+                                value="20"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    Air Temperature (°C) 
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                        <div
+                          class="MuiGrid2-root MuiGrid2-direction-xs-row css-q6pubx-MuiGrid2-root"
+                        >
+                          <div
+                            class="MuiFormControl-root MuiFormControl-fullWidth MuiTextField-root css-cmpglg-MuiFormControl-root-MuiTextField-root"
+                          >
+                            <label
+                              class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined MuiFormLabel-colorPrimary MuiFormLabel-filled MuiInputLabel-root MuiInputLabel-formControl MuiInputLabel-animated MuiInputLabel-shrink MuiInputLabel-sizeMedium MuiInputLabel-outlined css-15py2po-MuiFormLabel-root-MuiInputLabel-root"
+                              data-shrink="true"
+                              for=":rh:"
+                              id=":rh:-label"
+                            >
+                              Speed ms/Step 
+                            </label>
+                            <div
+                              class="MuiInputBase-root MuiOutlinedInput-root MuiInputBase-colorPrimary MuiInputBase-fullWidth MuiInputBase-formControl css-gl77hk-MuiInputBase-root-MuiOutlinedInput-root"
+                            >
+                              <input
+                                aria-invalid="false"
+                                class="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-MuiOutlinedInput-input"
+                                data-testid="other-speed"
+                                id=":rh:"
+                                min="0"
+                                type="number"
+                                value="100"
+                              />
+                              <fieldset
+                                aria-hidden="true"
+                                class="MuiOutlinedInput-notchedOutline css-1ll44ll-MuiOutlinedInput-notchedOutline"
+                              >
+                                <legend
+                                  class="css-w1u3ce"
+                                >
+                                  <span>
+                                    Speed ms/Step 
+                                  </span>
+                                </legend>
+                              </fieldset>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="MuiBox-root css-vnm1sd"
+                    >
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary css-qwqwzf-MuiButtonBase-root-MuiButton-root"
+                        tabindex="0"
+                        type="button"
+                      >
+                        Apply
+                      </button>
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-outlinedSecondary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-colorSecondary MuiButton-root MuiButton-outlined MuiButton-outlinedSecondary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-colorSecondary css-1ll68wd-MuiButtonBase-root-MuiButton-root"
+                        tabindex="0"
+                        type="button"
+                      >
+                        Reset
+                      </button>
+                      <button
+                        class="MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-outlinedSecondary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-colorSecondary MuiButton-root MuiButton-outlined MuiButton-outlinedSecondary MuiButton-sizeMedium MuiButton-outlinedSizeMedium MuiButton-colorSecondary css-1ll68wd-MuiButtonBase-root-MuiButton-root"
+                        tabindex="0"
+                        type="button"
+                      >
+                        Pause
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tk-disclosure"
+            >
+              <h3>
+                <button
+                  aria-controls=":ri:"
+                  aria-expanded="false"
+                  class="tk-disclosure__button"
+                  type="button"
+                >
+                  Real Time Data
+                </button>
+              </h3>
+              <div
+                class="tk-disclosure__content"
+                hidden=""
+                id=":ri:"
+              >
+                <div
+                  class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 MuiTableContainer-root css-656pns-MuiPaper-root-MuiTableContainer-root"
+                  style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+                >
+                  <h6
+                    class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-16ywj6e-MuiTypography-root"
+                    style="--Typography-textAlign: center;"
+                  >
+                    Simulation Data
+                  </h6>
+                  <table
+                    aria-label="color-based simulation data table"
+                    class="MuiTable-root css-14r8pf9-MuiTable-root"
+                  >
+                    <thead
+                      class="MuiTableHead-root css-1a7iywq-MuiTableHead-root"
+                    >
+                      <tr
+                        class="MuiTableRow-root MuiTableRow-head css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          scope="col"
+                        >
+                          Parameter
+                        </th>
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          scope="col"
+                        >
+                          Green
+                        </th>
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          scope="col"
+                        >
+                          Yellow
+                        </th>
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          scope="col"
+                        >
+                          Blue
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody
+                      class="MuiTableBody-root css-gmh7jj-MuiTableBody-root"
+                    >
+                      <tr
+                        class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          scope="row"
+                        >
+                          Reservoir Levels (%)
+                        </th>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-reservoir_levels_%-green"
+                        >
+                          70.00
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-reservoir_levels_%-yellow"
+                        >
+                          80.00
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-reservoir_levels_%-blue"
+                        >
+                          60.00
+                        </td>
+                      </tr>
+                      <tr
+                        class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          scope="row"
+                        >
+                          Pressure (PSI)
+                        </th>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-pressure_psi-green"
+                        >
+                          0
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-pressure_psi-yellow"
+                        >
+                          0
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-pressure_psi-blue"
+                        >
+                          0
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <br />
+                  <table
+                    aria-label="engine-based simulation data table"
+                    class="MuiTable-root css-14r8pf9-MuiTable-root"
+                  >
+                    <thead
+                      class="MuiTableHead-root css-1a7iywq-MuiTableHead-root"
+                    >
+                      <tr
+                        class="MuiTableRow-root MuiTableRow-head css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          scope="col"
+                        >
+                          Parameter
+                        </th>
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          data-testid="realTimeData-engine1-header"
+                          scope="col"
+                        >
+                          engine1
+                        </th>
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          data-testid="realTimeData-engine2-header"
+                          scope="col"
+                        >
+                          engine2
+                        </th>
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          data-testid="realTimeData-ramairturbine-header"
+                          scope="col"
+                        >
+                          ramAirTurbine
+                        </th>
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          data-testid="realTimeData-blueelectricpump-header"
+                          scope="col"
+                        >
+                          blueElectricPump
+                        </th>
+                        <th
+                          class="MuiTableCell-root MuiTableCell-head MuiTableCell-alignCenter MuiTableCell-sizeSmall css-10no6mi-MuiTableCell-root"
+                          data-testid="realTimeData-yellowelectricpump-header"
+                          scope="col"
+                        >
+                          yellowElectricPump
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody
+                      class="MuiTableBody-root css-gmh7jj-MuiTableBody-root"
+                    >
+                      <tr
+                        class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          scope="row"
+                        >
+                          Pump Status
+                        </th>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-pump_status-engine1"
+                        >
+                          Active
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-pump_status-engine2"
+                        >
+                          Active
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-pump_status-ramairturbine"
+                        >
+                          Inactive
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-pump_status-blueelectricpump"
+                        >
+                          Active
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-pump_status-yellowelectricpump"
+                        >
+                          Inactive
+                        </td>
+                      </tr>
+                      <tr
+                        class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          scope="row"
+                        >
+                          Valve Status
+                        </th>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-valve_status-engine1"
+                        >
+                          Open
+                        </td>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          data-testid="realTimeData-valve_status-engine2"
+                        >
+                          Open
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <br />
+                  <table
+                    aria-label="other-settings simulation data table"
+                    class="MuiTable-root css-14r8pf9-MuiTable-root"
+                  >
+                    <tbody
+                      class="MuiTableBody-root css-gmh7jj-MuiTableBody-root"
+                    >
+                      <tr
+                        class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          scope="row"
+                        >
+                          Air Temperature (°C)
+                        </th>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          colspan="3"
+                          data-testid="realTimeData-air_temperature_c"
+                        >
+                          20
+                        </td>
+                      </tr>
+                      <tr
+                        class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          scope="row"
+                        >
+                          PTU Threshold
+                        </th>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          colspan="3"
+                          data-testid="realTimeData-ptu_threshold"
+                        >
+                          500
+                        </td>
+                      </tr>
+                      <tr
+                        class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          scope="row"
+                        >
+                          System Speed
+                        </th>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          colspan="3"
+                          data-testid="realTimeData-system_speed"
+                        >
+                          100
+                        </td>
+                      </tr>
+                      <tr
+                        class="MuiTableRow-root css-fua8q5-MuiTableRow-root"
+                      >
+                        <th
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          scope="row"
+                        >
+                          Gross Weight
+                        </th>
+                        <td
+                          class="MuiTableCell-root MuiTableCell-body MuiTableCell-alignCenter MuiTableCell-sizeSmall css-1bqzpib-MuiTableCell-root"
+                          colspan="3"
+                          data-testid="realTimeData-gross_weight"
+                        >
+                          50000
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tk-disclosure"
+            >
+              <h3>
+                <button
+                  aria-controls=":rj:"
+                  aria-expanded="false"
+                  class="tk-disclosure__button"
+                  type="button"
+                >
+                  Failures
+                </button>
+              </h3>
+              <div
+                class="tk-disclosure__content"
+                hidden=""
+                id=":rj:"
+              >
+                <div
+                  class="MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation1 css-16y3qin-MuiPaper-root"
+                  style="--Paper-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);"
+                >
+                  <h6
+                    class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-16ywj6e-MuiTypography-root"
+                    style="--Typography-textAlign: center;"
+                  >
+                    Trigger Failures
+                  </h6>
+                  <div
+                    class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-1 css-octady-MuiGrid2-root"
+                  >
+                    <div
+                      class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row css-zgckm0-MuiGrid2-root"
+                    >
+                      <div
+                        class="MuiGrid2-root MuiGrid2-direction-xs-row css-1phklie-MuiGrid2-root"
+                      >
+                        <h6
+                          class="MuiTypography-root MuiTypography-subtitle2 MuiTypography-alignCenter css-1slyv21-MuiTypography-root"
+                          style="--Typography-textAlign: center;"
+                        >
+                          Pump Failures
+                        </h6>
+                      </div>
+                      <div
+                        class="MuiGrid2-root MuiGrid2-direction-xs-row css-11x6yka-MuiGrid2-root"
+                      >
+                        <div
+                          class="MuiBox-root css-itq5b1"
+                        >
+                          <button
+                            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
+                            data-testid="button-onTriggerPumpFailure-engine1"
+                            tabindex="0"
+                            type="button"
+                          >
+                            Eng 1
+                          </button>
+                          <button
+                            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
+                            data-testid="button-onTriggerPumpFailure-engine2"
+                            tabindex="0"
+                            type="button"
+                          >
+                            Eng 2
+                          </button>
+                          <button
+                            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
+                            data-testid="button-onTriggerPumpFailure-blueElectricPump"
+                            tabindex="0"
+                            type="button"
+                          >
+                            Eng 3
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row css-zgckm0-MuiGrid2-root"
+                    >
+                      <div
+                        class="MuiGrid2-root MuiGrid2-direction-xs-row css-1phklie-MuiGrid2-root"
+                      >
+                        <h6
+                          class="MuiTypography-root MuiTypography-subtitle2 MuiTypography-alignCenter css-1slyv21-MuiTypography-root"
+                          style="--Typography-textAlign: center;"
+                        >
+                          Valve Failures
+                        </h6>
+                      </div>
+                      <div
+                        class="MuiGrid2-root MuiGrid2-direction-xs-row css-11x6yka-MuiGrid2-root"
+                      >
+                        <div
+                          class="MuiBox-root css-itq5b1"
+                        >
+                          <button
+                            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
+                            data-testid="button-onTriggerValveFailure-engine1"
+                            tabindex="0"
+                            type="button"
+                          >
+                            Eng 1
+                          </button>
+                          <button
+                            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
+                            data-testid="button-onTriggerValveFailure-engine2"
+                            tabindex="0"
+                            type="button"
+                          >
+                            Eng 2
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row css-zgckm0-MuiGrid2-root"
+                    >
+                      <div
+                        class="MuiGrid2-root MuiGrid2-direction-xs-row css-1phklie-MuiGrid2-root"
+                      >
+                        <h6
+                          class="MuiTypography-root MuiTypography-subtitle2 MuiTypography-alignCenter css-1slyv21-MuiTypography-root"
+                          style="--Typography-textAlign: center;"
+                        >
+                          Line Leaks
+                        </h6>
+                      </div>
+                      <div
+                        class="MuiGrid2-root MuiGrid2-direction-xs-row css-11x6yka-MuiGrid2-root"
+                      >
+                        <div
+                          class="MuiBox-root css-itq5b1"
+                        >
+                          <button
+                            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
+                            data-testid="button-onTriggerLineLeak-green"
+                            tabindex="0"
+                            type="button"
+                          >
+                            Green
+                          </button>
+                          <button
+                            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
+                            data-testid="button-onTriggerLineLeak-yellow"
+                            tabindex="0"
+                            type="button"
+                          >
+                            Yellow
+                          </button>
+                          <button
+                            class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError MuiButton-root MuiButton-contained MuiButton-containedError MuiButton-sizeSmall MuiButton-containedSizeSmall MuiButton-colorError css-o1dkg0-MuiButtonBase-root-MuiButton-root"
+                            data-testid="button-onTriggerLineLeak-blue"
+                            tabindex="0"
+                            type="button"
+                          >
+                            Blue
+                          </button>
                         </div>
                       </div>
                     </div>
@@ -1572,23 +1414,19 @@ exports[`App Component > GIVEN the component is rendered > THEN it gets rendered
                 </div>
               </div>
             </div>
-          </div>
-          <div
-            class="right-container__header MuiBox-root css-mq9939"
-          >
-            <h6
-              class="MuiTypography-root MuiTypography-h6 css-9shrv5-MuiTypography-root"
+            <h3
+              class="controls__title"
             >
               About This Simulation
-            </h6>
+            </h3>
             <p
-              class="MuiTypography-root MuiTypography-body1 css-hthk0h-MuiTypography-root"
+              class="controls__text"
             >
               A working model of the A320's three hydraulic systems - green, blue and yellow - each with its own pumps, valves and reservoir. The simulation runs in a Web Worker and drives the ECAM display in real time. Use the overhead panel to operate the pumps and fire valves, the simulation controls to adjust operating parameters, and the failures panel to see how the system responds when a component is lost.
             </p>
           </div>
         </div>
-      </div>
+      </section>
     </div>
   </div>
 </DocumentFragment>

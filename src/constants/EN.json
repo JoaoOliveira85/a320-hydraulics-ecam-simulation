@@ -50,6 +50,8 @@
   },
   "simulation_controls": {
     "title": "Simulation Controls",
+    "panel_title": "Controls",
+    "introduction": "Introduction",
     "start": "Start",
     "pause": "Pause",
     "stop": "Stop",
