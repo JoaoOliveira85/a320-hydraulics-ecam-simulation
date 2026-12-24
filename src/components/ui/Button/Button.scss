@@ -1,0 +1,65 @@
+.tk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--control-h);
+  min-height: var(--control-h);
+  margin: 0;
+  padding: 1px var(--space-5);
+  background: var(--surface);
+  border: 1px solid var(--edge);
+  border-radius: 0;
+  box-shadow: var(--raised);
+  color: var(--text);
+  font: 400 var(--fs) / 1.35 var(--font-sans);
+  cursor: pointer;
+
+  &:hover {
+    background: var(--hover);
+  }
+
+  &:active {
+    padding: 2px 11px 0 13px;
+    background: var(--pressed);
+    box-shadow: var(--sunken);
+    color: var(--on-pressed);
+  }
+
+  &--primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+    font-weight: 700;
+
+    &:hover {
+      background: color-mix(in srgb, var(--accent) 86%, var(--text));
+    }
+
+    &:active {
+      background: var(--accent);
+      color: var(--on-accent);
+    }
+  }
+
+  // An outline, not a red fill: solid red belongs to the instruments' warnings.
+  &--danger {
+    border-color: var(--danger);
+    color: var(--danger);
+    font-weight: 700;
+
+    &:hover,
+    &:active {
+      background: var(--danger);
+      color: var(--on-status);
+    }
+  }
+
+  &:disabled {
+    padding: 1px var(--space-5);
+    background: transparent;
+    border: 1px dashed var(--edge);
+    box-shadow: none;
+    color: var(--text-muted);
+    cursor: default;
+  }
+}

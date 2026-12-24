@@ -1,0 +1,48 @@
+.tk-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+
+  &__control {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  &__unit {
+    flex: none;
+    color: var(--text-muted);
+    font: 400 var(--fs-sm) / 1.35 var(--font-mono);
+  }
+
+  &__error {
+    color: var(--danger);
+    font-size: var(--fs-sm);
+  }
+}
+
+.tk-input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--control-h);
+  margin: 0;
+  padding: 1px var(--space-4);
+  background: var(--well);
+  border: 1px solid var(--edge);
+  border-radius: 0;
+  box-shadow: var(--sunken);
+  color: var(--text);
+  font: 400 var(--fs) / 1.35 var(--font-mono);
+
+  &:hover {
+    border-color: var(--text-muted);
+  }
+
+  &[aria-invalid="true"] {
+    padding: 0 7px;
+    border: 2px solid var(--danger);
+    box-shadow: none;
+  }
+}

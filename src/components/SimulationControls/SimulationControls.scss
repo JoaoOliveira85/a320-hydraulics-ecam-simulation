@@ -12,3 +12,9 @@
     max-width: 68ch;
   }
 }
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}

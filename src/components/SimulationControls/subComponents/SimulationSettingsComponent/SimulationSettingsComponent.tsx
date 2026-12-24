@@ -1,14 +1,9 @@
-import { ChangeEvent, useState } from "react";
-import {
-  Box,
-  Button,
-  TextField,
-  Typography,
-  Paper,
-  Grid2 as Grid,
-} from "@mui/material";
+import { useState } from "react";
 import { SimulationSettings, Color, TypesOfPumps } from "types";
 import defaultSettings from "workers/simulationDefaultSettings.json";
+import { Button, Group, NumberField } from "components/ui";
+import EN from "constants/EN.json";
+import "./SimulationSettingsComponent.scss";
 
 type SimulationSettingsComponentProps = {
   onApplySettings: (setting: SimulationSettings) => void;
@@ -20,24 +15,29 @@ export const SimulationSettingsComponent = ({
   onResetSettings,
 }: Readonly<SimulationSettingsComponentProps>) => {
   const [settings, setSettings] = useState(defaultSettings);
+  const [appliedSettings, setAppliedSettings] = useState(defaultSettings);
+  const isChanged =
+    JSON.stringify(settings) !== JSON.stringify(appliedSettings);
 
   const handleChange =
     <K extends keyof SimulationSettings, S extends keyof SimulationSettings[K]>(
       category: K,
       key: S,
     ) =>
-    (event: ChangeEvent<HTMLInputElement>) => {
-      const value = Number(event.target.value);
-      if (!Number.isFinite(value)) return;
+    (value: number) => {
       setSettings((prevSettings) => ({
         ...prevSettings,
         [category]: { ...prevSettings[category], [key]: value },
       }));
     };
 
-  const applySettings = () => onApplySettings(settings);
+  const applySettings = (nextSettings: typeof settings) => {
+    setAppliedSettings(nextSettings);
+    onApplySettings(nextSettings);
+  };
   const resetSettings = () => {
     setSettings(defaultSettings);
+    setAppliedSettings(defaultSettings);
     onResetSettings();
   };
 
@@ -47,9 +47,9 @@ export const SimulationSettingsComponent = ({
     fields: Partial<
       | Color
       | TypesOfPumps
-      | { key: keyof SimulationSettings["other"]; label: string }
+      | { key: keyof SimulationSettings["other"]; label: string; unit?: string }
     >[];
-    unit: string;
+    unit?: string;
   };
 
   const settingsConfig: SettingsConfig[] = [
@@ -83,91 +83,73 @@ export const SimulationSettingsComponent = ({
       fields: [
         { key: "hydraulicLineMaxPressure", label: "Line Max Pressure" },
         { key: "ptuThreshold", label: "PTU Threshold" },
-        { key: "airTemperature", label: "Air Temperature (°C)" },
-        { key: "speed", label: "Speed ms/Step" },
+        { key: "airTemperature", label: "Air Temperature", unit: "°C" },
+        { key: "speed", label: "Speed", unit: "ms/step" },
       ],
-      unit: "",
     },
   ];
 
   return (
-    <Paper>
-      <Box component="form">
-        {settingsConfig.map((section) => (
-          <Box key={section.category} sx={{ mt: 3 }}>
-            <Typography variant="h6">{section.title}</Typography>
-            <Grid
-              container
-              spacing={2}
-              sx={{
-                display: "grid",
-                gridTemplateColumns: "repeat(12, 1fr)",
-              }}
-            >
-              {section.fields.map((field) => {
-                const fieldKey = typeof field === "string" ? field : field.key;
-                const label = typeof field === "string" ? field : field.label;
-                return (
-                  <Grid
-                    key={fieldKey}
-                    sx={{
-                      gridColumn: {
-                        xs: "span 12",
-                        sm: "span 6",
-                        md: "span 4",
-                      },
-                    }}
-                  >
-                    <TextField
-                      label={`${label} ${section.unit || ""}`}
-                      slotProps={{
-                        htmlInput: {
-                          "data-testid": `${section.category}-${fieldKey}`,
-                          min: 0,
-                        },
-                      }}
-                      type="number"
-                      value={
-                        settings[section.category][
-                          fieldKey as keyof SimulationSettings[typeof section.category]
-                        ]
-                      }
-                      onChange={handleChange(
-                        section.category,
-                        fieldKey as keyof SimulationSettings[typeof section.category],
-                      )}
-                      fullWidth
-                    />
-                  </Grid>
-                );
-              })}
-            </Grid>
-          </Box>
-        ))}
-
-        <Box sx={{ mt: 4, display: "flex", gap: 2 }}>
-          <Button variant="contained" color="primary" onClick={applySettings}>
-            Apply
-          </Button>
-          <Button variant="outlined" color="secondary" onClick={resetSettings}>
-            Reset
-          </Button>
-          <Button
-            variant="outlined"
-            color="secondary"
-            onClick={() => {
-              const nextSettings = {
-                ...settings,
-                other: { ...settings.other, status: !settings.other.status },
-              };
-              setSettings(nextSettings);
-              onApplySettings(nextSettings);
-            }}
+    <form>
+      {settingsConfig.map((section) => (
+        <Group key={section.category} title={section.title}>
+          <div
+            className={
+              section.fields.length > 3
+                ? "settings__fields settings__fields--wide"
+                : "settings__fields"
+            }
           >
-            {settings.other.status ? "Pause" : "Resume"}
-          </Button>
-        </Box>
-      </Box>
-    </Paper>
+            {section.fields.map((field) => {
+              const { key, label, unit } =
+                typeof field === "string"
+                  ? { key: field, label: EN.names[field], unit: section.unit }
+                  : field;
+              const fieldKey =
+                key as keyof SimulationSettings[typeof section.category];
+              const value = settings[section.category][fieldKey];
+              return (
+                <NumberField
+                  key={key}
+                  data-testid={`${section.category}-${key}`}
+                  label={label}
+                  unit={unit}
+                  min={0}
+                  value={value}
+                  error={
+                    value < 0 && key !== "airTemperature"
+                      ? EN.simulation_controls.negative_value
+                      : undefined
+                  }
+                  onValueChange={handleChange(section.category, fieldKey)}
+                />
+              );
+            })}
+          </div>
+        </Group>
+      ))}
+
+      <p className="settings__status" role="status">
+        {isChanged && EN.simulation_controls.not_applied}
+      </p>
+      <div className="button-row">
+        <Button variant="primary" onClick={() => applySettings(settings)}>
+          Apply
+        </Button>
+        <Button onClick={resetSettings}>Reset</Button>
+        <Button
+          onClick={() => {
+            const nextSettings = {
+              ...settings,
+              other: { ...settings.other, status: !settings.other.status },
+            };
+            setSettings(nextSettings);
+            applySettings(nextSettings);
+          }}
+        >
+          {settings.other.status ? "Pause" : "Resume"}
+        </Button>
+      </div>
+    </form>
   );
 };

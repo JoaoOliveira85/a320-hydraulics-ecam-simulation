@@ -10,6 +10,16 @@
       "contrast": "High contrast"
     }
   },
+  "names": {
+    "green": "Green",
+    "yellow": "Yellow",
+    "blue": "Blue",
+    "engine1": "Engine 1",
+    "engine2": "Engine 2",
+    "blueElectricPump": "Blue electric",
+    "yellowElectricPump": "Yellow electric",
+    "ramAirTurbine": "Ram air turbine"
+  },
   "ecam": {
     "title": "ECAM"
   },
@@ -55,6 +65,8 @@
     "start": "Start",
     "pause": "Pause",
     "stop": "Stop",
+    "not_applied": "Changes not applied yet. Press Apply to use them.",
+    "negative_value": "Enter 0 or more",
     "summary_title": "About This Simulation",
     "summary_text": "A working model of the A320's three hydraulic systems - green, blue and yellow - each with its own pumps, valves and reservoir. The simulation runs in a Web Worker and drives the ECAM display in real time. Use the overhead panel to operate the pumps and fire valves, the simulation controls to adjust operating parameters, and the failures panel to see how the system responds when a component is lost."
   },
