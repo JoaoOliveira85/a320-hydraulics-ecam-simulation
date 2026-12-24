@@ -1,0 +1,106 @@
+// Design tokens: one set of names, three themes. The theme is set as data-theme
+// on the root element, by the script in index.html and then by the Shell.
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c0c0b;
+  --surface: #1a1918;
+  --header: #24221f;
+  --well: #0c0c0b;
+  --hover: #282623;
+  --highlight: #38352f;
+  --pressed: #0c0c0b;
+  --on-pressed: #edebe4;
+  --divider: #2a2825;
+  --text: #edebe4;
+  --text-muted: #a5a29b;
+  --accent: #4a8aff;
+  --on-accent: #0c0c0b;
+  --danger: #f27059;
+  --warning: #e8b33c;
+  --on-status: #0c0c0b;
+  --edge: #7a766d;
+  --bevel-light: #5f5b53;
+  --bevel-shade: #000000;
+  --focus: var(--accent);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f2f0e8;
+  --surface: #e6e3d9;
+  --header: #dad7cc;
+  --well: #fbfaf6;
+  --hover: #f4f2ea;
+  --highlight: #fbfaf6;
+  --pressed: #fbfaf6;
+  --on-pressed: #111111;
+  --divider: #ccc9bf;
+  --text: #111111;
+  --text-muted: #444444;
+  --accent: #1746d6;
+  --on-accent: #f2f0e8;
+  --danger: #b5332a;
+  --warning: #744c00;
+  --on-status: #fbfaf6;
+  --edge: #75726a;
+  --bevel-light: #ffffff;
+  --bevel-shade: #77736a;
+}
+
+[data-theme="contrast"] {
+  --bg: #000000;
+  --surface: #000000;
+  --header: #141414;
+  --well: #000000;
+  --hover: #2b2b2b;
+  --highlight: #3a3a3a;
+  --pressed: #ffffff;
+  --on-pressed: #000000;
+  --divider: #8a8a8a;
+  --text: #ffffff;
+  --text-muted: #d9d9d9;
+  --accent: #9cc4ff;
+  --on-accent: #000000;
+  --danger: #ff9e8f;
+  --warning: #ffd54d;
+  --on-status: #000000;
+  --edge: #d0d0d0;
+  --bevel-light: #c4c4c4;
+  --bevel-shade: #5e5e5e;
+  --focus: #ffff4d;
+}
+
+:root {
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 6px;
+  --space-4: 8px;
+  --space-5: 12px;
+  --space-6: 16px;
+
+  --control-h: 28px;
+  --control-h-sm: 24px;
+  --row-h: 24px;
+
+  --font-sans: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  --fs-xs: 0.6875rem;
+  --fs-sm: 0.75rem;
+  --fs: 0.8125rem;
+  --fs-md: 0.9375rem;
+
+  // Raised: press it. Sunken: it holds content, or it is pressed.
+  --raised: inset 2px 2px 0 var(--bevel-light),
+    inset -2px -2px 0 var(--bevel-shade);
+  --sunken: inset 2px 2px 0 var(--bevel-shade),
+    inset -2px -2px 0 var(--bevel-light);
+}
+
+@media (pointer: coarse) {
+  :root {
+    --control-h: 40px;
+    --control-h-sm: 32px;
+    --row-h: 40px;
+  }
+}
