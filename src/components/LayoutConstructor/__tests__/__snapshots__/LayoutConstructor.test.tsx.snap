@@ -73,6 +73,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                     class="button-row"
                   >
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="eng1-pump"
                       type="button"
@@ -80,6 +81,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                       ENG 1 Pump
                     </button>
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="elec-pump"
                       type="button"
@@ -87,6 +89,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                       Blue Pump
                     </button>
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="eng2-pump"
                       type="button"
@@ -94,6 +97,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                       ENG 2 Pump
                     </button>
                     <button
+                      aria-pressed="false"
                       class="tk-btn tk-btn--default"
                       id="rat-man-on"
                       type="button"
@@ -101,6 +105,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                       RAM MAN
                     </button>
                     <button
+                      aria-pressed="false"
                       class="tk-btn tk-btn--default"
                       id="elec-pump-2"
                       type="button"
@@ -121,6 +126,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                     class="button-row"
                   >
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="eng1-valve"
                       type="button"
@@ -128,6 +134,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                       ENG 1 Valve
                     </button>
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="eng2-valve"
                       type="button"
@@ -148,6 +155,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                     class="button-row"
                   >
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="ptu-auto"
                       type="button"
@@ -1173,6 +1181,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                     class="button-row"
                   >
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="eng1-pump"
                       type="button"
@@ -1180,6 +1189,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                       ENG 1 Pump
                     </button>
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="elec-pump"
                       type="button"
@@ -1187,6 +1197,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                       Blue Pump
                     </button>
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="eng2-pump"
                       type="button"
@@ -1194,6 +1205,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                       ENG 2 Pump
                     </button>
                     <button
+                      aria-pressed="false"
                       class="tk-btn tk-btn--default"
                       id="rat-man-on"
                       type="button"
@@ -1201,6 +1213,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                       RAM MAN
                     </button>
                     <button
+                      aria-pressed="false"
                       class="tk-btn tk-btn--default"
                       id="elec-pump-2"
                       type="button"
@@ -1221,6 +1234,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                     class="button-row"
                   >
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="eng1-valve"
                       type="button"
@@ -1228,6 +1242,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                       ENG 1 Valve
                     </button>
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="eng2-valve"
                       type="button"
@@ -1248,6 +1263,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                     class="button-row"
                   >
                     <button
+                      aria-pressed="true"
                       class="tk-btn tk-btn--default"
                       id="ptu-auto"
                       type="button"

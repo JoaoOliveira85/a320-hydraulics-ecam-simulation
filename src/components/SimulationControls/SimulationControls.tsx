@@ -26,6 +26,9 @@ export const SimulationControls = () => {
   const {
     simControls: { resetSimulation, updateSettings },
     controls: { handlePumpButton, handleValveButton, handlePtuButton },
+    pumps,
+    valves,
+    ptus,
   } = hydraulicSystem;
 
   const failureManager = (system: HydraulicContextType) => {
@@ -52,6 +55,9 @@ export const SimulationControls = () => {
         summary: EN.overhead_panel.title,
         details: (
           <OverheadPanel
+            pumps={pumps}
+            valves={valves}
+            ptus={ptus}
             handlePumpButton={handlePumpButton}
             handleValveButton={handleValveButton}
             handlePtuButton={handlePtuButton}
@@ -90,6 +96,9 @@ export const SimulationControls = () => {
       },
     ],
     [
+      pumps,
+      valves,
+      ptus,
       handlePumpButton,
       handleValveButton,
       handlePtuButton,

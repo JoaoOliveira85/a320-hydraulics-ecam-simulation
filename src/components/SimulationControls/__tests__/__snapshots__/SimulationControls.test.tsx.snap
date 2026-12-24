@@ -48,6 +48,7 @@ exports[`SimulationControls > GIVEN the component is rendered > THEN it is rende
                 class="button-row"
               >
                 <button
+                  aria-pressed="true"
                   class="tk-btn tk-btn--default"
                   id="eng1-pump"
                   type="button"
@@ -55,6 +56,7 @@ exports[`SimulationControls > GIVEN the component is rendered > THEN it is rende
                   ENG 1 Pump
                 </button>
                 <button
+                  aria-pressed="true"
                   class="tk-btn tk-btn--default"
                   id="elec-pump"
                   type="button"
@@ -62,6 +64,7 @@ exports[`SimulationControls > GIVEN the component is rendered > THEN it is rende
                   Blue Pump
                 </button>
                 <button
+                  aria-pressed="true"
                   class="tk-btn tk-btn--default"
                   id="eng2-pump"
                   type="button"
@@ -69,6 +72,7 @@ exports[`SimulationControls > GIVEN the component is rendered > THEN it is rende
                   ENG 2 Pump
                 </button>
                 <button
+                  aria-pressed="false"
                   class="tk-btn tk-btn--default"
                   id="rat-man-on"
                   type="button"
@@ -76,6 +80,7 @@ exports[`SimulationControls > GIVEN the component is rendered > THEN it is rende
                   RAM MAN
                 </button>
                 <button
+                  aria-pressed="false"
                   class="tk-btn tk-btn--default"
                   id="elec-pump-2"
                   type="button"
@@ -96,6 +101,7 @@ exports[`SimulationControls > GIVEN the component is rendered > THEN it is rende
                 class="button-row"
               >
                 <button
+                  aria-pressed="true"
                   class="tk-btn tk-btn--default"
                   id="eng1-valve"
                   type="button"
@@ -103,6 +109,7 @@ exports[`SimulationControls > GIVEN the component is rendered > THEN it is rende
                   ENG 1 Valve
                 </button>
                 <button
+                  aria-pressed="true"
                   class="tk-btn tk-btn--default"
                   id="eng2-valve"
                   type="button"
@@ -123,6 +130,7 @@ exports[`SimulationControls > GIVEN the component is rendered > THEN it is rende
                 class="button-row"
               >
                 <button
+                  aria-pressed="true"
                   class="tk-btn tk-btn--default"
                   id="ptu-auto"
                   type="button"

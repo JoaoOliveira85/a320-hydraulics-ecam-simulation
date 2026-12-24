@@ -14,6 +14,7 @@ exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered c
       class="button-row"
     >
       <button
+        aria-pressed="true"
         class="tk-btn tk-btn--default"
         id="eng1-pump"
         type="button"
@@ -21,6 +22,7 @@ exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered c
         ENG 1 Pump
       </button>
       <button
+        aria-pressed="true"
         class="tk-btn tk-btn--default"
         id="elec-pump"
         type="button"
@@ -28,6 +30,7 @@ exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered c
         Blue Pump
       </button>
       <button
+        aria-pressed="false"
         class="tk-btn tk-btn--default"
         id="eng2-pump"
         type="button"
@@ -35,6 +38,7 @@ exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered c
         ENG 2 Pump
       </button>
       <button
+        aria-pressed="false"
         class="tk-btn tk-btn--default"
         id="rat-man-on"
         type="button"
@@ -42,6 +46,7 @@ exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered c
         RAM MAN
       </button>
       <button
+        aria-pressed="false"
         class="tk-btn tk-btn--default"
         id="elec-pump-2"
         type="button"
@@ -62,6 +67,7 @@ exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered c
       class="button-row"
     >
       <button
+        aria-pressed="true"
         class="tk-btn tk-btn--default"
         id="eng1-valve"
         type="button"
@@ -69,6 +75,7 @@ exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered c
         ENG 1 Valve
       </button>
       <button
+        aria-pressed="false"
         class="tk-btn tk-btn--default"
         id="eng2-valve"
         type="button"
@@ -89,6 +96,7 @@ exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered c
       class="button-row"
     >
       <button
+        aria-pressed="true"
         class="tk-btn tk-btn--default"
         id="ptu-auto"
         type="button"

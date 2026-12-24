@@ -11,61 +11,67 @@ exports[`CockpitComponent Component > GIVEN the component is rendered > THEN it 
       src="assets/overhead_panel_day_hyd_offc.webp"
     />
     <button
+      aria-pressed="true"
+      class="overhead-buttons__engine1"
       data-testid="button-engine1"
     >
       <img
         alt="Engine 1 Toggle"
-        class="overhead-buttons__engine1"
         src="assets/buttons/eng1_day_on.webp"
         style="opacity: 0;"
       />
     </button>
     <button
+      aria-pressed="true"
+      class="overhead-buttons__engine2"
       data-testid="button-engine2"
     >
       <img
         alt="Engine 2 Toggle"
-        class="overhead-buttons__engine2"
         src="assets/buttons/eng2_day_on.webp"
         style="opacity: 0;"
       />
     </button>
     <button
+      aria-pressed="false"
+      class="overhead-buttons__ramAirTurbine"
       data-testid="button-ramTurbine"
     >
       <img
         alt="RAT MAN Toggle"
-        class="overhead-buttons__ramAirTurbine"
         src="assets/buttons/rat_day_on.webp"
         style="opacity: 0;"
       />
     </button>
     <button
+      aria-pressed="true"
+      class="overhead-buttons__powerTransferUnit"
       data-testid="button-ptu"
     >
       <img
         alt="PTU Toggle"
-        class="overhead-buttons__powerTransferUnit"
         src="assets/buttons/ptu_day_on.webp"
         style="opacity: 0;"
       />
     </button>
     <button
+      aria-pressed="true"
+      class="overhead-buttons__blueElectricPump"
       data-testid="button-electricBlue"
     >
       <img
         alt="Blue Elec Toggle"
-        class="overhead-buttons__blueElectricPump"
         src="assets/buttons/blue_pump_day_on.webp"
         style="opacity: 0;"
       />
     </button>
     <button
+      aria-pressed="false"
+      class="overhead-buttons__yellowElectricPump"
       data-testid="button-electricYellow"
     >
       <img
         alt="Yellow Elec Toggle"
-        class="overhead-buttons__yellowElectricPump"
         src="assets/buttons/elec_pump_day_on.webp"
         style="opacity: 0;"
       />

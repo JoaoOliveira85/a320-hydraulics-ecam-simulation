@@ -25,6 +25,16 @@
     color: var(--on-pressed);
   }
 
+  // The accent bar marks what is on: the bevel alone is too faint.
+  &[aria-pressed="true"] {
+    padding: 2px 11px 0 13px;
+    background: var(--pressed);
+    box-shadow:
+      inset 0 -3px 0 var(--accent),
+      var(--sunken);
+    color: var(--on-pressed);
+  }
+
   &--primary {
     background: var(--accent);
     border-color: var(--accent);
@@ -61,5 +71,12 @@
     box-shadow: none;
     color: var(--text-muted);
     cursor: default;
+  }
+}
+
+@media (forced-colors: active) {
+  .tk-btn[aria-pressed="true"] {
+    border-color: Highlight;
+    border-bottom-width: 4px;
   }
 }

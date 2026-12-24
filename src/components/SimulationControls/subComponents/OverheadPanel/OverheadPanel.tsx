@@ -5,11 +5,14 @@ import { Button, Group } from "components/ui";
 
 const {
   overhead_panel: {
-    instruments: { hydraulic_pumps, valves, ptus },
+    instruments: { hydraulic_pumps, valves: valveText, ptus: ptuText },
   },
 } = EN;
 
 export const OverheadPanel: React.FC<OverheadPanelProps> = ({
+  pumps,
+  valves,
+  ptus,
   handlePumpButton,
   handleValveButton,
   handlePtuButton,
@@ -22,6 +25,7 @@ export const OverheadPanel: React.FC<OverheadPanelProps> = ({
             <Button
               key={id}
               id={id}
+              pressed={pumps[operation]}
               onClick={() => handlePumpButton(operation)}
             >
               {label}
@@ -30,12 +34,13 @@ export const OverheadPanel: React.FC<OverheadPanelProps> = ({
         </div>
       </Group>
 
-      <Group title={valves.sub_title}>
+      <Group title={valveText.sub_title}>
         <div className="button-row">
           {ValveList.map(({ id, label, operation }) => (
             <Button
               key={id}
               id={id}
+              pressed={valves[operation]}
               onClick={() => handleValveButton(operation)}
             >
               {label}
@@ -44,10 +49,15 @@ export const OverheadPanel: React.FC<OverheadPanelProps> = ({
         </div>
       </Group>
 
-      <Group title={ptus.sub_title}>
+      <Group title={ptuText.sub_title}>
         <div className="button-row">
           {PtuList.map(({ id, label, operation }) => (
-            <Button key={id} id={id} onClick={() => handlePtuButton(operation)}>
+            <Button
+              key={id}
+              id={id}
+              pressed={ptus[operation]}
+              onClick={() => handlePtuButton(operation)}
+            >
               {label}
             </Button>
           ))}

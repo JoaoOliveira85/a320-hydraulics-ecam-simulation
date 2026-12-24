@@ -187,4 +187,28 @@ describe("CockpitComponent Component", () => {
       });
     });
   });
+  describe("GIVEN some systems are on and others off", () => {
+    test.each([
+      [EN.overhead_component.engine1, true],
+      [EN.overhead_component.engine2, false],
+      [EN.overhead_component.rat, true],
+      [EN.overhead_component.ptu, false],
+      [EN.overhead_component.blueElec, true],
+      [EN.overhead_component.yellowElec, false],
+    ])("THEN %s says whether it is on: %s", (name, pressed) => {
+      mockHydraulicContext({
+        ...mockDefaultHydraulicContext,
+        pumps: {
+          engine1: true,
+          engine2: false,
+          ramAirTurbine: true,
+          blueElectricPump: true,
+          yellowElectricPump: false,
+        },
+        ptus: { powerTransferUnit: false },
+      });
+      renderWithWrappers(<OverheadComponent />);
+      expect(screen.getByRole("button", { name, pressed })).toBeInTheDocument();
+    });
+  });
 });
