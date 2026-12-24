@@ -37,4 +37,33 @@ describe("RealTimeData", () => {
       expect(engine1).toHaveTextContent("Closed");
     });
   });
+  describe("GIVEN a value changes", () => {
+    test("THEN only a change of state is announced", () => {
+      const context = {
+        ...mockDefaultHydraulicContext,
+        reservoires: { green: 50, blue: 50, yellow: 50 },
+      };
+      mockHydraulicContext(context);
+      const { rerender } = renderWithWrappers(<RealTimeData />);
+      const status = () => screen.getByRole("status").textContent;
+      const before = status();
+
+      mockHydraulicContext({
+        ...context,
+        reservoires: { green: 49.5, blue: 50, yellow: 50 },
+      });
+      rerender(<RealTimeData />);
+      expect(
+        screen.getByTestId("realTimeData-reservoir_levels_%-green"),
+      ).toHaveTextContent("49.50");
+      expect(status()).toBe(before);
+
+      mockHydraulicContext({
+        ...context,
+        reservoires: { green: 19.9, blue: 50, yellow: 50 },
+      });
+      rerender(<RealTimeData />);
+      expect(status()).toBe("Reservoir below 20 %: Green");
+    });
+  });
 });

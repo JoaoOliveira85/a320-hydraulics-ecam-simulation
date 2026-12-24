@@ -72,6 +72,12 @@
   },
   "real_time_data": {
     "title": "Real Time Data",
+    "systems": "Hydraulic systems",
+    "pumps_and_valves": "Pumps and fire valves",
+    "no_valve": "No valve",
+    "conditions": "Conditions",
+    "low_level": "Reservoir below 20 %",
+    "levels_normal": "All reservoirs above 20 %",
     "engine": {
       "title": "Engine",
       "eng1": "ENG 1",
