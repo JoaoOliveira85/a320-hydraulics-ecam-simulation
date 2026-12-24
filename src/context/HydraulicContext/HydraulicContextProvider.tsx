@@ -19,6 +19,17 @@ import HydraulicWorker from "workers/hydraulicsWorker.js?worker";
 import defaultSettings from "workers/simulationDefaultSettings.json";
 import { HydraulicContext } from "./HydraulicContext";
 
+// How the worker starts, and what it goes back to after a reset.
+const START_PUMPS = {
+  ...defaultSettings.engineStartStatus,
+  ...defaultSettings.pumpStartStatus,
+};
+const START_VALVES = {
+  engine1: defaultSettings.valveStartStatus.green,
+  engine2: defaultSettings.valveStartStatus.yellow,
+};
+const START_PTUS = { powerTransferUnit: defaultSettings.ptuStartStatus };
+
 interface HydraulicProviderProps {
   children: ReactNode;
   initialState?: Partial<HydraulicContextType>;
@@ -46,31 +57,24 @@ export const HydraulicContextProvider = ({
   });
 
   const [pumps, setPumps] = useState({
-    engine1:
-      initialState?.pumps?.engine1 ?? defaultSettings.engineStartStatus.engine1,
-    engine2:
-      initialState?.pumps?.engine2 ?? defaultSettings.engineStartStatus.engine2,
+    engine1: initialState?.pumps?.engine1 ?? START_PUMPS.engine1,
+    engine2: initialState?.pumps?.engine2 ?? START_PUMPS.engine2,
     ramAirTurbine:
-      initialState?.pumps?.ramAirTurbine ??
-      defaultSettings.pumpStartStatus.ramAirTurbine,
+      initialState?.pumps?.ramAirTurbine ?? START_PUMPS.ramAirTurbine,
     blueElectricPump:
-      initialState?.pumps?.blueElectricPump ??
-      defaultSettings.pumpStartStatus.blueElectricPump,
+      initialState?.pumps?.blueElectricPump ?? START_PUMPS.blueElectricPump,
     yellowElectricPump:
-      initialState?.pumps?.yellowElectricPump ??
-      defaultSettings.pumpStartStatus.yellowElectricPump,
+      initialState?.pumps?.yellowElectricPump ?? START_PUMPS.yellowElectricPump,
   });
 
   const [ptus, setPtus] = useState({
     powerTransferUnit:
-      initialState?.ptus?.powerTransferUnit ?? defaultSettings.ptuStartStatus,
+      initialState?.ptus?.powerTransferUnit ?? START_PTUS.powerTransferUnit,
   });
 
   const [valves, setValves] = useState({
-    engine1:
-      initialState?.valves?.engine1 ?? defaultSettings.valveStartStatus.green,
-    engine2:
-      initialState?.valves?.engine2 ?? defaultSettings.valveStartStatus.yellow,
+    engine1: initialState?.valves?.engine1 ?? START_VALVES.engine1,
+    engine2: initialState?.valves?.engine2 ?? START_VALVES.engine2,
   });
 
   const [other, setOther] = useState({
@@ -175,6 +179,9 @@ export const HydraulicContextProvider = ({
 
   const resetSimulation = () => {
     workerRef.current!.postMessage({ type: WorkerActions.RESET_SIMULATION });
+    setPumps(START_PUMPS);
+    setValves(START_VALVES);
+    setPtus(START_PTUS);
   };
 
   const triggerFailure = (failure: string, id: string) => {

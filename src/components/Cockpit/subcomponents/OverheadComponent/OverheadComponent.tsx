@@ -13,8 +13,7 @@ import blueElectricPumpDay from "assets/buttons/blue_pump_day_on.webp";
 import blueElectricPumpNight from "assets/buttons/blue_pump_night_on.webp";
 import yellowElectricPumpDay from "assets/buttons/elec_pump_day_on.webp";
 import yellowElectricPumpNight from "assets/buttons/elec_pump_night_on.webp";
-import { useMediaQuery } from "@mui/material";
-import { useHydraulicContext } from "hooks";
+import { useHydraulicContext, useTheme } from "hooks";
 import { Ptus, Pumps } from "types";
 
 import EN from "constants/EN.json";
@@ -44,9 +43,7 @@ const images: ImageCollection = {
 };
 
 export const OverheadComponent = () => {
-  const currentTheme = useMediaQuery("(prefers-color-scheme: dark)")
-    ? "night"
-    : "day";
+  const currentTheme = useTheme().theme === "light" ? "day" : "night";
 
   const context = useContext(HydraulicContext);
 
@@ -64,6 +61,8 @@ export const OverheadComponent = () => {
         className="overhead-image"
       />
       <button
+        className="overhead-buttons__engine1"
+        aria-pressed={pumps.engine1}
         data-testid="button-engine1"
         onClick={() => handlePumpButton(Pumps["engine1"])}
       >
@@ -71,10 +70,11 @@ export const OverheadComponent = () => {
           src={images[currentTheme]["engine1"]}
           alt={EN.overhead_component.engine1}
           style={{ opacity: pumps["engine1"] ? 0 : 1 }}
-          className={`overhead-buttons__${"engine1"}`}
         />
       </button>
       <button
+        className="overhead-buttons__engine2"
+        aria-pressed={pumps.engine2}
         data-testid="button-engine2"
         onClick={() => handlePumpButton(Pumps["engine2"])}
       >
@@ -82,10 +82,11 @@ export const OverheadComponent = () => {
           src={images[currentTheme]["engine2"]}
           alt={EN.overhead_component.engine2}
           style={{ opacity: pumps["engine2"] ? 0 : 1 }}
-          className={`overhead-buttons__${"engine2"}`}
         />
       </button>
       <button
+        className="overhead-buttons__ramAirTurbine"
+        aria-pressed={pumps.ramAirTurbine}
         data-testid="button-ramTurbine"
         onClick={() => handlePumpButton(Pumps["ramAirTurbine"])}
       >
@@ -93,10 +94,11 @@ export const OverheadComponent = () => {
           src={images[currentTheme]["ramAirTurbine"]}
           alt={EN.overhead_component.rat}
           style={{ opacity: pumps["ramAirTurbine"] ? 1 : 0 }}
-          className={`overhead-buttons__${"ramAirTurbine"}`}
         />
       </button>
       <button
+        className="overhead-buttons__powerTransferUnit"
+        aria-pressed={ptus.powerTransferUnit}
         data-testid="button-ptu"
         onClick={() => handlePtuButton(Ptus["powerTransferUnit"])}
       >
@@ -104,10 +106,11 @@ export const OverheadComponent = () => {
           src={images[currentTheme]["powerTransferUnit"]}
           alt={EN.overhead_component.ptu}
           style={{ opacity: ptus["powerTransferUnit"] ? 0 : 1 }}
-          className={`overhead-buttons__${"powerTransferUnit"}`}
         />
       </button>
       <button
+        className="overhead-buttons__blueElectricPump"
+        aria-pressed={pumps.blueElectricPump}
         data-testid="button-electricBlue"
         onClick={() => handlePumpButton(Pumps["blueElectricPump"])}
       >
@@ -115,10 +118,11 @@ export const OverheadComponent = () => {
           src={images[currentTheme]["blueElectricPump"]}
           alt={EN.overhead_component.blueElec}
           style={{ opacity: pumps["blueElectricPump"] ? 0 : 1 }}
-          className={`overhead-buttons__${"blueElectricPump"}`}
         />
       </button>
       <button
+        className="overhead-buttons__yellowElectricPump"
+        aria-pressed={pumps.yellowElectricPump}
         data-testid="button-electricYellow"
         onClick={() => handlePumpButton(Pumps["yellowElectricPump"])}
       >
@@ -126,7 +130,6 @@ export const OverheadComponent = () => {
           src={images[currentTheme]["yellowElectricPump"]}
           alt={EN.overhead_component.yellowElec}
           style={{ opacity: pumps["yellowElectricPump"] ? 1 : 0 }}
-          className={`overhead-buttons__${"yellowElectricPump"}`}
         />
       </button>
     </div>

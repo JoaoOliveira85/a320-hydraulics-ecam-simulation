@@ -1,0 +1,51 @@
+.tk-disclosure {
+  &__button {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    width: 100%;
+    min-height: var(--control-h);
+    padding: 1px var(--space-5);
+    background: var(--surface);
+    border: 1px solid var(--edge);
+    border-radius: 0;
+    box-shadow: var(--raised);
+    color: var(--text);
+    font: 700 var(--fs) / 1.35 var(--font-sans);
+    text-align: start;
+    cursor: pointer;
+
+    // Drawn with borders, so it also shows in forced colors.
+    &::before {
+      content: "";
+      flex: none;
+      width: 7px;
+      height: 7px;
+      border: solid currentColor;
+      border-width: 0 2px 2px 0;
+      transform: translateX(-2px) rotate(-45deg);
+    }
+
+    &:hover {
+      background: var(--hover);
+    }
+
+    &:active,
+    &[aria-expanded="true"] {
+      padding: 2px 11px 0 13px;
+      background: var(--pressed);
+      box-shadow: var(--sunken);
+      color: var(--on-pressed);
+    }
+
+    &[aria-expanded="true"]::before {
+      transform: translateY(-2px) rotate(45deg);
+    }
+  }
+
+  &__content:not([hidden]) {
+    padding: var(--space-5);
+    border: 1px solid var(--divider);
+    border-top: 0;
+  }
+}

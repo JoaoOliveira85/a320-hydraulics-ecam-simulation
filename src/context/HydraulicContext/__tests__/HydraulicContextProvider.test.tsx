@@ -386,4 +386,36 @@ describe("HydraulicContextProvider", () => {
       type: WorkerActions.RESET_SIMULATION,
     });
   });
+
+  it("resetSimulation puts pumps, valves and the PTU back as the simulation starts", () => {
+    let testContext: HydraulicContextType | undefined;
+    const TestComponent = () => {
+      testContext = useContext(HydraulicContext);
+      return null;
+    };
+
+    render(
+      <HydraulicContextProvider>
+        <TestComponent />
+      </HydraulicContextProvider>,
+    );
+    const { pumps, valves, ptus } = testContext!;
+
+    act(() => {
+      testContext!.controls.handlePumpButton("blueElectricPump");
+      testContext!.controls.handlePumpButton("ramAirTurbine");
+      testContext!.controls.handleValveButton("engine2");
+      testContext!.controls.handlePtuButton("powerTransferUnit");
+    });
+    expect(testContext!.pumps).not.toEqual(pumps);
+    expect(testContext!.valves).not.toEqual(valves);
+    expect(testContext!.ptus).not.toEqual(ptus);
+
+    act(() => {
+      testContext!.simControls.resetSimulation();
+    });
+    expect(testContext!.pumps).toEqual(pumps);
+    expect(testContext!.valves).toEqual(valves);
+    expect(testContext!.ptus).toEqual(ptus);
+  });
 });

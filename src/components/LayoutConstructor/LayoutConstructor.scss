@@ -1,0 +1,57 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  max-width: $breakpoint-xl;
+  margin: 0 auto;
+  padding: var(--space-6);
+
+  @media (min-width: $breakpoint-sm) {
+    padding: var(--space-6) 24px;
+  }
+
+  @media (min-width: $breakpoint-md) {
+    flex-direction: row;
+    gap: 0;
+    height: 100%;
+    min-height: 900px;
+  }
+}
+
+// The instrument keeps its exact size, so its frame is drawn outside it.
+.left-container {
+  min-height: 350px;
+  overflow: hidden;
+  background: var(--well);
+  box-shadow:
+    -2px -2px 0 var(--bevel-shade),
+    2px 2px 0 var(--bevel-light);
+
+  @media (min-width: $breakpoint-sm) {
+    min-height: 500px;
+  }
+
+  @media (min-width: $breakpoint-md) {
+    flex: 2;
+    min-width: 400px;
+    height: 100%;
+  }
+}
+
+.right-container {
+  @media (min-width: $breakpoint-md) {
+    flex: 1;
+    min-width: 40%;
+    height: 100%;
+    overflow: auto;
+
+    // Not padding: that would take width from the instrument.
+    > * {
+      margin-inline-start: 10px;
+    }
+  }
+
+  @media (min-width: $breakpoint-lg) {
+    min-width: 30%;
+  }
+}

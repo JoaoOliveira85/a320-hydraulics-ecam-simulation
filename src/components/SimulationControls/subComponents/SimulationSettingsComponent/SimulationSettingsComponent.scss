@@ -1,0 +1,18 @@
+.settings {
+  &__fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(6.5rem, 100%), 1fr));
+    gap: var(--space-4) var(--space-5);
+
+    &--wide {
+      grid-template-columns: repeat(auto-fill, minmax(min(9rem, 100%), 1fr));
+    }
+  }
+
+  // Keeps its line when empty, so the buttons don't move.
+  &__status {
+    min-height: 1.35em;
+    margin: var(--space-5) 0 var(--space-3);
+    color: var(--warning);
+  }
+}

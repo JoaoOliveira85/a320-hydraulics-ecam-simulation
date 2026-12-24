@@ -1,6 +1,6 @@
 import React from "react";
-import { Box, Button, Typography, Paper, Grid2 as Grid } from "@mui/material";
 import { Colors, Pumps, TypesOfPumps, TypesOfValves, Valves } from "types";
+import { Button, Group } from "components/ui";
 
 interface FailureControlsProps {
   onTriggerPumpFailure: (pump: TypesOfPumps) => void;
@@ -52,55 +52,28 @@ export const FailureControls: React.FC<FailureControlsProps> = ({
   onTriggerLineLeak,
 }) => {
   const renderFailureButtons = ({ title, action, items }: Failure) => (
-    <Grid container key={title} sx={{ mb: 2 }}>
-      <Grid
-        sx={{
-          gridColumn: "1 / -1",
-          mb: 1,
-        }}
-      >
-        <Typography variant="subtitle2" align="center">
-          {title}
-        </Typography>
-      </Grid>
-      <Grid
-        sx={{
-          gridColumn: "1 / -1",
-        }}
-      >
-        <Box display="flex" justifyContent="center" gap={1} flexWrap="wrap">
-          {items.map((item) => (
-            <Button
-              key={String(item.id)}
-              data-testid={`button-${action}-${item.id}`}
-              variant="contained"
-              color="error"
-              size="small"
-              onClick={() => {
-                if (action === "onTriggerPumpFailure")
-                  onTriggerPumpFailure(item.id as TypesOfPumps);
-                if (action === "onTriggerValveFailure")
-                  onTriggerValveFailure(item.id as TypesOfValves);
-                if (action === "onTriggerLineLeak")
-                  onTriggerLineLeak(item.id as Colors);
-              }}
-            >
-              {item.label}
-            </Button>
-          ))}
-        </Box>
-      </Grid>
-    </Grid>
+    <Group key={title} title={title}>
+      <div className="button-row">
+        {items.map((item) => (
+          <Button
+            key={String(item.id)}
+            data-testid={`button-${action}-${item.id}`}
+            variant="danger"
+            onClick={() => {
+              if (action === "onTriggerPumpFailure")
+                onTriggerPumpFailure(item.id as TypesOfPumps);
+              if (action === "onTriggerValveFailure")
+                onTriggerValveFailure(item.id as TypesOfValves);
+              if (action === "onTriggerLineLeak")
+                onTriggerLineLeak(item.id as Colors);
+            }}
+          >
+            {item.label}
+          </Button>
+        ))}
+      </div>
+    </Group>
   );
 
-  return (
-    <Paper sx={{ padding: 2, margin: 2 }}>
-      <Typography variant="h6" align="center" sx={{ mb: 2 }}>
-        Trigger Failures
-      </Typography>
-      <Grid container spacing={1}>
-        {failureConfig.map((config) => renderFailureButtons(config))}
-      </Grid>
-    </Paper>
-  );
+  return <>{failureConfig.map((config) => renderFailureButtons(config))}</>;
 };

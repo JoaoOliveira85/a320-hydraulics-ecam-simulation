@@ -1,16 +1,10 @@
 import { ReactElement } from "react";
 import { render, RenderOptions } from "@testing-library/react";
-import { ThemeProvider } from "@mui/material";
-import { darkTheme, lightTheme } from "styles/themes";
 import { HydraulicContextProvider } from "context";
-
-interface RenderWithWrappersOptions extends RenderOptions {
-  theme?: "lightTheme" | "darkTheme";
-}
 
 export const renderWithWrappers = (
   children: ReactElement,
-  { theme = "lightTheme", ...options }: RenderWithWrappersOptions = {},
+  options?: RenderOptions,
 ) => {
   const mockInitialState = {
     pressures: {
@@ -33,11 +27,9 @@ export const renderWithWrappers = (
   };
 
   return render(
-    <ThemeProvider theme={theme === "darkTheme" ? lightTheme : darkTheme}>
-      <HydraulicContextProvider initialState={mockInitialState}>
-        {children}
-      </HydraulicContextProvider>
-    </ThemeProvider>,
+    <HydraulicContextProvider initialState={mockInitialState}>
+      {children}
+    </HydraulicContextProvider>,
     options,
   );
 };

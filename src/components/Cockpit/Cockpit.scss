@@ -1,3 +1,29 @@
+.cockpit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  overflow: hidden;
+  background: black;
+
+  &__overhead,
+  &__front {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__overhead {
+    height: 20%;
+  }
+
+  &__front {
+    width: 100%;
+    height: 80%;
+  }
+}
+
 .cockpit-container {
   position: relative;
   height: 100%;

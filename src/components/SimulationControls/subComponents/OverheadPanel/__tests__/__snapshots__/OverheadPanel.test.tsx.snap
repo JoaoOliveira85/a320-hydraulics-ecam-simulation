@@ -2,143 +2,108 @@
 
 exports[`OverheadPanel > GIVEN the component is rendered > THEN it is rendered correctly 1`] = `
 <DocumentFragment>
-  <div
-    class="MuiBox-root css-1et8dn9"
+  <fieldset
+    class="tk-group"
   >
-    <h6
-      class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
-      style="--Typography-textAlign: center;"
+    <legend
+      class="tk-group__title"
     >
       Hydraulic Pumps
-    </h6>
+    </legend>
     <div
-      class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
+      class="button-row"
     >
-      <div
-        class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+      <button
+        aria-pressed="true"
+        class="tk-btn tk-btn--default"
+        id="eng1-pump"
+        type="button"
       >
-        <button
-          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-saux9s-MuiButtonBase-root-MuiButton-root"
-          id="eng1-pump"
-          tabindex="0"
-          type="button"
-        >
-          ENG 1 Pump
-        </button>
-      </div>
-      <div
-        class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+        ENG 1 Pump
+      </button>
+      <button
+        aria-pressed="true"
+        class="tk-btn tk-btn--default"
+        id="elec-pump"
+        type="button"
       >
-        <button
-          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-saux9s-MuiButtonBase-root-MuiButton-root"
-          id="elec-pump"
-          tabindex="0"
-          type="button"
-        >
-          Blue Pump
-        </button>
-      </div>
-      <div
-        class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+        Blue Pump
+      </button>
+      <button
+        aria-pressed="false"
+        class="tk-btn tk-btn--default"
+        id="eng2-pump"
+        type="button"
       >
-        <button
-          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-saux9s-MuiButtonBase-root-MuiButton-root"
-          id="eng2-pump"
-          tabindex="0"
-          type="button"
-        >
-          ENG 2 Pump
-        </button>
-      </div>
-      <div
-        class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+        ENG 2 Pump
+      </button>
+      <button
+        aria-pressed="false"
+        class="tk-btn tk-btn--default"
+        id="rat-man-on"
+        type="button"
       >
-        <button
-          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-saux9s-MuiButtonBase-root-MuiButton-root"
-          id="rat-man-on"
-          tabindex="0"
-          type="button"
-        >
-          RAM MAN
-        </button>
-      </div>
-      <div
-        class="MuiGrid2-root MuiGrid2-direction-xs-row css-1n9mx5w-MuiGrid2-root"
+        RAM MAN
+      </button>
+      <button
+        aria-pressed="false"
+        class="tk-btn tk-btn--default"
+        id="elec-pump-2"
+        type="button"
       >
-        <button
-          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-saux9s-MuiButtonBase-root-MuiButton-root"
-          id="elec-pump-2"
-          tabindex="0"
-          type="button"
-        >
-          Y Elec Pump
-        </button>
-      </div>
+        Y Elec Pump
+      </button>
     </div>
-  </div>
-  <div
-    class="MuiBox-root css-1et8dn9"
+  </fieldset>
+  <fieldset
+    class="tk-group"
   >
-    <h6
-      class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
-      style="--Typography-textAlign: center;"
+    <legend
+      class="tk-group__title"
     >
       Engine Fire Valves
-    </h6>
+    </legend>
     <div
-      class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
+      class="button-row"
     >
-      <div
-        class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
+      <button
+        aria-pressed="true"
+        class="tk-btn tk-btn--default"
+        id="eng1-valve"
+        type="button"
       >
-        <button
-          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-saux9s-MuiButtonBase-root-MuiButton-root"
-          id="eng1-valve"
-          tabindex="0"
-          type="button"
-        >
-          ENG 1 Valve
-        </button>
-      </div>
-      <div
-        class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
+        ENG 1 Valve
+      </button>
+      <button
+        aria-pressed="false"
+        class="tk-btn tk-btn--default"
+        id="eng2-valve"
+        type="button"
       >
-        <button
-          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-saux9s-MuiButtonBase-root-MuiButton-root"
-          id="eng2-valve"
-          tabindex="0"
-          type="button"
-        >
-          ENG 2 Valve
-        </button>
-      </div>
+        ENG 2 Valve
+      </button>
     </div>
-  </div>
-  <div
-    class="MuiBox-root css-1et8dn9"
+  </fieldset>
+  <fieldset
+    class="tk-group"
   >
-    <h6
-      class="MuiTypography-root MuiTypography-h6 MuiTypography-alignCenter css-1feua4j-MuiTypography-root"
-      style="--Typography-textAlign: center;"
+    <legend
+      class="tk-group__title"
     >
       PTUs
-    </h6>
+    </legend>
     <div
-      class="MuiGrid2-root MuiGrid2-container MuiGrid2-direction-xs-row MuiGrid2-spacing-xs-2 css-6xp2us-MuiGrid2-root"
+      class="button-row"
     >
-      <div
-        class="MuiGrid2-root MuiGrid2-direction-xs-row css-fer6v7-MuiGrid2-root"
+      <button
+        aria-pressed="true"
+        class="tk-btn tk-btn--default"
+        id="ptu-auto"
+        type="button"
       >
-        <button
-          class="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth MuiButton-root MuiButton-contained MuiButton-containedPrimary MuiButton-sizeMedium MuiButton-containedSizeMedium MuiButton-colorPrimary MuiButton-fullWidth css-saux9s-MuiButtonBase-root-MuiButton-root"
-          id="ptu-auto"
-          tabindex="0"
-          type="button"
-        >
-          PTU (auto)
-        </button>
-      </div>
+        PTU (auto)
+      </button>
     </div>
-  </div>
+  </fieldset>
 </DocumentFragment>
 `;

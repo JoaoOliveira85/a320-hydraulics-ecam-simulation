@@ -1,0 +1,57 @@
+.tk-tablewrap {
+  padding: 2px;
+  background: var(--well);
+  box-shadow: var(--sunken);
+  overflow: auto;
+
+  & + & {
+    margin-top: var(--space-4);
+  }
+}
+
+.tk-table {
+  width: 100%;
+  min-width: 18rem;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+
+  caption {
+    padding: var(--space-2) var(--space-4);
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+    text-align: start;
+  }
+
+  th,
+  td {
+    height: var(--row-h);
+    padding: 2px var(--space-4);
+    border-bottom: 1px solid var(--divider);
+    text-align: start;
+  }
+
+  th {
+    font-weight: 400;
+  }
+
+  thead th {
+    background: var(--header);
+    font: 700 var(--fs-xs) / 1.45 var(--font-mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .tk-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    text-align: end;
+    white-space: nowrap;
+  }
+}
+
+@media (forced-colors: active) {
+  .tk-tablewrap {
+    border: 1px solid CanvasText;
+  }
+}

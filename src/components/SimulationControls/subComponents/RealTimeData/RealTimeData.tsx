@@ -1,17 +1,14 @@
 import React, { useContext } from "react";
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableContainer,
-  TableHead,
-  TableRow,
-  Paper,
-  Typography,
-} from "@mui/material";
 import { useHydraulicContext } from "hooks";
-import { Color } from "types";
+import { Color, TypesOfPumps, TypesOfValves } from "types";
 import { HydraulicContext } from "context";
+import { Table } from "components/ui";
+import EN from "constants/EN.json";
+
+const COLORS: Color[] = ["green", "yellow", "blue"];
+
+// The level under which the ECAM shows "LO".
+const LOW_LEVEL = 20;
 
 const sanitize = (str: string) =>
   str
@@ -24,15 +21,11 @@ export const RealTimeData: React.FC = () => {
 
   const { reservoires, pressures, pumps, valves, other } =
     useHydraulicContext(context);
-  const pumpStatuses = Object.entries(pumps).map(([pump, isActive]) => ({
-    name: pump,
-    status: isActive ? "Active" : "Inactive",
-  }));
 
-  const valveStatuses = Object.entries(valves).map(([valve, isOpen]) => ({
-    name: valve,
-    status: isOpen ? "Open" : "Closed",
-  }));
+  // Says only what changed state, so a screen reader isn't given every number.
+  const lowReservoirs = COLORS.filter(
+    (color) => reservoires[color] < LOW_LEVEL,
+  ).map((color) => EN.names[color]);
 
   const tableDataColor = [
     {
@@ -50,17 +43,6 @@ export const RealTimeData: React.FC = () => {
         yellow: pressures.yellow,
         blue: pressures.blue,
       },
-    },
-  ];
-
-  const tableDataEngine = [
-    {
-      parameter: "Pump Status",
-      statuses: pumpStatuses,
-    },
-    {
-      parameter: "Valve Status",
-      statuses: valveStatuses,
     },
   ];
 
@@ -84,104 +66,91 @@ export const RealTimeData: React.FC = () => {
   ];
 
   return (
-    <TableContainer
-      component={Paper}
-      sx={{ maxWidth: 800, margin: "auto", my: 4, padding: 2 }}
-    >
-      <Typography variant="h6" align="center" sx={{ mb: 2 }}>
-        Simulation Data
-      </Typography>
+    <>
+      <p className="real-time-data__status" role="status">
+        {lowReservoirs.length > 0
+          ? `${EN.real_time_data.low_level}: ${lowReservoirs.join(", ")}`
+          : EN.real_time_data.levels_normal}
+      </p>
 
-      <Table size="small" aria-label="color-based simulation data table">
-        <TableHead>
-          <TableRow>
-            <TableCell align="center">Parameter</TableCell>
-            <TableCell align="center">Green</TableCell>
-            <TableCell align="center">Yellow</TableCell>
-            <TableCell align="center">Blue</TableCell>
-          </TableRow>
-        </TableHead>
-        <TableBody>
+      <Table caption={EN.real_time_data.systems}>
+        <thead>
+          <tr>
+            <th scope="col">Parameter</th>
+            {COLORS.map((color) => (
+              <th key={color} scope="col" className="tk-num">
+                {EN.names[color]}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
           {tableDataColor.map((row) => (
-            <TableRow key={row.parameter}>
-              <TableCell component="th" scope="row" align="center">
-                {row.parameter}
-              </TableCell>
-              {(["green", "yellow", "blue"] as Color[]).map((color) => (
-                <TableCell
+            <tr key={row.parameter}>
+              <th scope="row">{row.parameter}</th>
+              {COLORS.map((color) => (
+                <td
                   key={color}
-                  align="center"
+                  className="tk-num"
                   data-testid={`realTimeData-${sanitize(
                     row.parameter,
                   )}-${color}`}
                 >
                   {row.values[color]}
-                </TableCell>
+                </td>
               ))}
-            </TableRow>
+            </tr>
           ))}
-        </TableBody>
+        </tbody>
       </Table>
 
-      <br />
-
-      <Table size="small" aria-label="engine-based simulation data table">
-        <TableHead>
-          <TableRow>
-            <TableCell align="center">Parameter</TableCell>
-            {pumpStatuses.map((pump) => (
-              <TableCell
-                key={pump.name}
-                align="center"
-                data-testid={`realTimeData-${sanitize(pump.name)}-header`}
+      <Table caption={EN.real_time_data.pumps_and_valves}>
+        <thead>
+          <tr>
+            <th scope="col">Pump</th>
+            <th scope="col">Pump Status</th>
+            <th scope="col">Valve Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          {(Object.keys(pumps) as TypesOfPumps[]).map((pump) => (
+            <tr key={pump}>
+              <th
+                scope="row"
+                data-testid={`realTimeData-${sanitize(pump)}-header`}
               >
-                {pump.name.replace(/-/g, " ")}
-              </TableCell>
-            ))}
-          </TableRow>
-        </TableHead>
-        <TableBody>
-          {tableDataEngine.map((row) => (
-            <TableRow key={row.parameter}>
-              <TableCell component="th" scope="row" align="center">
-                {row.parameter}
-              </TableCell>
-              {row.statuses.map((status) => (
-                <TableCell
-                  key={status.name}
-                  align="center"
-                  data-testid={`realTimeData-${sanitize(
-                    row.parameter,
-                  )}-${sanitize(status.name)}`}
-                >
-                  {status.status}
-                </TableCell>
-              ))}
-            </TableRow>
+                {EN.names[pump]}
+              </th>
+              <td data-testid={`realTimeData-pump_status-${sanitize(pump)}`}>
+                {pumps[pump] ? "Active" : "Inactive"}
+              </td>
+              {pump in valves ? (
+                <td data-testid={`realTimeData-valve_status-${sanitize(pump)}`}>
+                  {valves[pump as TypesOfValves] ? "Open" : "Closed"}
+                </td>
+              ) : (
+                <td>{EN.real_time_data.no_valve}</td>
+              )}
+            </tr>
           ))}
-        </TableBody>
+        </tbody>
       </Table>
 
-      <br />
-
-      <Table size="small" aria-label="other-settings simulation data table">
-        <TableBody>
+      <Table caption={EN.real_time_data.conditions}>
+        <tbody>
           {tableDataOther.map((row) => (
-            <TableRow key={row.parameter}>
-              <TableCell component="th" scope="row" align="center">
-                {row.parameter}
-              </TableCell>
-              <TableCell
-                align="center"
-                colSpan={3}
+            <tr key={row.parameter}>
+              <th scope="row">{row.parameter}</th>
+              <td
+                className="tk-num"
                 data-testid={`realTimeData-${sanitize(row.parameter)}`}
               >
                 {row.value}
-              </TableCell>
-            </TableRow>
+              </td>
+            </tr>
           ))}
-        </TableBody>
+        </tbody>
       </Table>
-    </TableContainer>
+    </>
   );
 };

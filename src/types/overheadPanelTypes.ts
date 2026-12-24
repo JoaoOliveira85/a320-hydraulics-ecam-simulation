@@ -44,6 +44,9 @@ export type Valve = Record<TypesOfValves, boolean>;
 export type Ptu = Record<TypesOfPtus, boolean>;
 
 export interface OverheadPanelProps {
+  pumps: Pump;
+  valves: Valve;
+  ptus: Ptu;
   handlePumpButton: (button: TypesOfPumps) => void;
   handleValveButton: (button: TypesOfValves) => void;
   handlePtuButton: (button: TypesOfPtus) => void;

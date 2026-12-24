@@ -39,7 +39,7 @@ describe("CockpitComponent Component", () => {
       test("THEN the component is rendered with dark assets", () => {
         mockedUseMediaQuery.mockReturnValue(true);
 
-        renderWithWrappers(<CockpitComponent />, { theme: "darkTheme" });
+        renderWithWrappers(<CockpitComponent />);
 
         const image = screen.getByAltText(EN.cockpit_simulation.ecamAlt);
         expect(image).toBeInTheDocument();

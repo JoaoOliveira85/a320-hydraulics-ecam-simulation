@@ -1,0 +1,13 @@
+.tk-group {
+  min-width: 0;
+  border: 0;
+
+  & + & {
+    margin-top: var(--space-6);
+  }
+
+  &__title {
+    padding-bottom: var(--space-3);
+    font-weight: 700;
+  }
+}

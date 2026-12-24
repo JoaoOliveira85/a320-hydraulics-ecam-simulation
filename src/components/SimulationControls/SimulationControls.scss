@@ -1,0 +1,24 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+
+  &__title {
+    margin-top: var(--space-4);
+    font-size: var(--fs-md);
+  }
+
+  &__text {
+    max-width: 68ch;
+  }
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.real-time-data__status {
+  margin-bottom: var(--space-3);
+}
