@@ -1,4 +1,4 @@
-import { screen, fireEvent } from "@testing-library/react";
+import { screen, fireEvent, render } from "@testing-library/react";
 import { describe, test, expect, vi } from "vitest";
 import {
   mockDefaultHydraulicContext,
@@ -234,6 +234,36 @@ describe("SimulationControls", () => {
           }),
         );
       });
+    });
+  });
+
+  describe("GIVEN a system is switched", () => {
+    test.each([
+      ["ENG 1 Pump", { pumps: { engine1: false } }],
+      ["ENG 1 Valve", { valves: { engine1: false } }],
+      ["PTU (auto)", { ptus: { powerTransferUnit: false } }],
+    ])("THEN the %s button follows it", (name, change) => {
+      const context = mockDefaultHydraulicContext;
+      const on = {
+        ...context,
+        pumps: { ...context.pumps, engine1: true },
+        valves: { ...context.valves, engine1: true },
+        ptus: { powerTransferUnit: true },
+      };
+      mockHydraulicContext(on);
+      const { rerender } = render(<SimulationControls />);
+      fireEvent.click(
+        screen.getByRole("button", { name: EN.overhead_panel.title }),
+      );
+      expect(
+        screen.getByRole("button", { name, pressed: true }),
+      ).toBeInTheDocument();
+
+      mockHydraulicContext({ ...on, ...change } as typeof on);
+      rerender(<SimulationControls />);
+      expect(
+        screen.getByRole("button", { name, pressed: false }),
+      ).toBeInTheDocument();
     });
   });
 });

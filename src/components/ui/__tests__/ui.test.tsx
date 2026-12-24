@@ -1,8 +1,8 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { act, fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { describe, expect, test, vi } from "vitest";
+import { afterEach, describe, expect, test, vi } from "vitest";
 import "@testing-library/jest-dom";
-import { Disclosure, Tabs } from "..";
+import { Disclosure, Table, Tabs } from "..";
 
 const items = ["One", "Two", "Three"].map((label) => ({
   id: label.toLowerCase(),
@@ -101,5 +101,49 @@ describe("Disclosure", () => {
     fireEvent.click(button);
     expect(onOpenChange).toHaveBeenCalledWith(true);
     expect(button).toHaveAttribute("aria-expanded", "false");
+  });
+});
+
+describe("Table", () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+    vi.unstubAllGlobals();
+  });
+
+  test("is a tab stop only while it scrolls", () => {
+    let measure = () => {};
+    vi.stubGlobal(
+      "ResizeObserver",
+      class {
+        constructor(callback: () => void) {
+          measure = callback;
+        }
+        observe() {}
+        disconnect() {}
+      },
+    );
+    vi.spyOn(Element.prototype, "clientWidth", "get").mockReturnValue(300);
+    const contentWidth = vi
+      .spyOn(Element.prototype, "scrollWidth", "get")
+      .mockReturnValue(300);
+    render(
+      <Table caption="Pressures">
+        <tbody />
+      </Table>,
+    );
+
+    act(() => measure());
+    expect(screen.queryByRole("region")).not.toBeInTheDocument();
+
+    contentWidth.mockReturnValue(500);
+    act(() => measure());
+    expect(screen.getByRole("region", { name: "Pressures" })).toHaveAttribute(
+      "tabindex",
+      "0",
+    );
+
+    contentWidth.mockReturnValue(300);
+    act(() => measure());
+    expect(screen.queryByRole("region")).not.toBeInTheDocument();
   });
 });

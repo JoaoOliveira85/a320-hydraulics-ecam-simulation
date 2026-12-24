@@ -1,4 +1,4 @@
-import { renderHook } from "@testing-library/react";
+import { act, renderHook } from "@testing-library/react";
 import { afterEach, describe, expect, test, vi } from "vitest";
 import indexHtml from "../../../../index.html?raw";
 
@@ -33,5 +33,19 @@ describe("useTheme", () => {
     const { useTheme } = await import("../useTheme");
     const { result } = renderHook(() => useTheme());
     expect(result.current.theme).toBe(firstTheme());
+  });
+
+  test("auto follows the system when it changes", async () => {
+    const system = Object.assign(new EventTarget(), { matches: false });
+    vi.stubGlobal("matchMedia", () => system);
+    const { useTheme } = await import("../useTheme");
+    const { result } = renderHook(() => useTheme());
+    expect(result.current).toEqual({ choice: "auto", theme: "light" });
+
+    act(() => {
+      system.matches = true;
+      system.dispatchEvent(new Event("change"));
+    });
+    expect(result.current).toEqual({ choice: "auto", theme: "dark" });
   });
 });
