@@ -77,7 +77,7 @@
     "no_valve": "No valve",
     "conditions": "Conditions",
     "low_level": "Reservoir below 20 %",
-    "levels_normal": "All reservoirs above 20 %",
+    "levels_normal": "All reservoirs at 20 % or more",
     "engine": {
       "title": "Engine",
       "eng1": "ENG 1",

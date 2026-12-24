@@ -80,7 +80,6 @@
   --space-6: 16px;
 
   --control-h: 28px;
-  --control-h-sm: 24px;
   --row-h: 24px;
 
   --font-sans: "Atkinson Hyperlegible Next", system-ui, sans-serif;
@@ -100,7 +99,6 @@
 @media (pointer: coarse) {
   :root {
     --control-h: 40px;
-    --control-h-sm: 32px;
     --row-h: 40px;
   }
 }

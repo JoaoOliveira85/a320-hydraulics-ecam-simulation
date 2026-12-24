@@ -694,7 +694,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 1`]
                   class="real-time-data__status"
                   role="status"
                 >
-                  All reservoirs above 20 %
+                  All reservoirs at 20 % or more
                 </p>
                 <div
                   class="tk-tablewrap"
@@ -1802,7 +1802,7 @@ exports[`GIVEN the component is rendered > THEN it gets rendered as expected 2`]
                   class="real-time-data__status"
                   role="status"
                 >
-                  All reservoirs above 20 %
+                  All reservoirs at 20 % or more
                 </p>
                 <div
                   class="tk-tablewrap"

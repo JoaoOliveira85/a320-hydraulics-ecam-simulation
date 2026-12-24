@@ -77,7 +77,10 @@
   }
 
   // Amber shows on both photographs, which are dark here. Drawn inside,
-  // because the panel cuts off what goes past its edge.
+  // because the panel cuts off what goes past its edge. The ring keeps its
+  // color in forced colors, since the photograph doesn't change with them.
+  forced-color-adjust: none;
+
   &:focus-visible {
     outline: 3px solid #ffbf00;
     outline-offset: -3px;

@@ -3,7 +3,7 @@ import "./NumberField.scss";
 
 type NumberFieldProps = Omit<
   ComponentPropsWithoutRef<"input">,
-  "type" | "value" | "onChange" | "id"
+  "type" | "value" | "onChange" | "id" | "className"
 > & {
   label: ReactNode;
   value: number;
